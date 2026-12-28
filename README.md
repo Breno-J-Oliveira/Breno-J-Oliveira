@@ -368,23 +368,35 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 
 ## 05 · Projetos em *destaque*
 
-<sub>Quatro projetos que representam meu trabalho com APIs, aplicações web e segurança. Clique na imagem para abrir o estudo de caso.</sub>
+<p><sub>Quatro projetos que mostram meu trabalho com produtos web, APIs e segurança, da ideia à implementação.</sub></p>
 
 <a href="https://breno-oliveira.vercel.app/projetos/nexly/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/projects/covers/nexly-narrow.svg" />
-    <img src="assets/projects/covers/nexly.svg" alt="Nexly. Sistema de gestão para pequenos negócios e barbearias, com agenda, estoque e vendas integrados em uma arquitetura multiempresa." width="100%" />
+    <img src="assets/projects/covers/nexly.svg" alt="Nexly, sistema de gestão para pequenos negócios com agenda, estoque e vendas integrados." width="100%" />
   </picture>
 </a>
 
-<p>
-  <sub><b>STATUS</b></sub><br />Concluído · TCC aprovado<br /><br />
-  <sub><b>TECNOLOGIAS</b></sub><br /><code>TypeScript</code> <code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Docker</code><br /><br />
-  <sub><b>MINHA CONTRIBUIÇÃO</b></sub><br />Atuação principalmente no back-end: APIs e regras de negócio que integram agenda, estoque e vendas (com baixa de insumos ao concluir o atendimento), além de autenticação e isolamento de dados entre empresas.<br /><br />
-  <sub><b>DESTAQUE TÉCNICO</b></sub><br />Isolamento multiempresa com políticas por linha (RLS) no PostgreSQL.
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <sub><b>MINHA ATUAÇÃO</b></sub>
+      <p>Atuei principalmente no back-end, desenvolvendo APIs e regras de negócio para conectar agenda, estoque e vendas. O fluxo inclui a baixa de insumos ao concluir um atendimento, além de autenticação e isolamento de dados por empresa.</p>
+    </td>
+    <td width="42%" valign="top">
+      <sub><b>DESTAQUE TÉCNICO</b></sub>
+      <p>Políticas RLS no PostgreSQL para manter os dados de cada empresa isolados.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub><b>TECNOLOGIAS</b></sub><br />
+      <code>TypeScript</code> <code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Docker</code>
+    </td>
+  </tr>
+</table>
 
-<p>
+<p align="center">
   <a href="https://breno-oliveira.vercel.app/projetos/nexly/"><img src="assets/buttons/estudo-de-caso.svg" width="198" height="44" alt="Estudo de caso do Nexly" /></a>
   <a href="https://github.com/Breno-J-Oliveira/Nexly"><img src="assets/buttons/codigo.svg" width="130" height="44" alt="Código do Nexly no GitHub" /></a>
 </p>
@@ -394,18 +406,30 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/projects/covers/purple-talent-narrow.svg" />
-    <img src="assets/projects/covers/purple-talent.svg" alt="Purple Talent. Plataforma acadêmica de recrutamento em cibersegurança, com vagas, candidaturas, desafios práticos e avaliação por mentores." width="100%" />
+    <img src="assets/projects/covers/purple-talent.svg" alt="Purple Talent, plataforma acadêmica de recrutamento em cibersegurança com vagas, candidaturas e desafios práticos." width="100%" />
   </picture>
 </a>
 
-<p>
-  <sub><b>STATUS</b></sub><br />Em andamento · plataforma publicada<br /><br />
-  <sub><b>TECNOLOGIAS</b></sub><br /><code>Python</code> <code>Flask</code> <code>SQLite</code> <code>JavaScript</code> <code>QEMU</code> <code>Playwright</code><br /><br />
-  <sub><b>MINHA CONTRIBUIÇÃO</b></sub><br />Desenvolvimento da plataforma em uma equipe de cinco pessoas.<br /><br />
-  <sub><b>DESTAQUE TÉCNICO</b></sub><br />Desafios práticos em laboratórios de máquinas virtuais descartáveis (QEMU/Ubuntu), com avaliação por mentores.
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <sub><b>MINHA ATUAÇÃO</b></sub>
+      <p>Contribuí para o desenvolvimento da plataforma em uma equipe de cinco pessoas, reunindo vagas, candidaturas e desafios de cibersegurança.</p>
+    </td>
+    <td width="42%" valign="top">
+      <sub><b>DESTAQUE TÉCNICO</b></sub>
+      <p>Laboratórios com QEMU e Ubuntu para desafios práticos em ambientes virtuais descartáveis.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub><b>TECNOLOGIAS</b></sub><br />
+      <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>JavaScript</code> <code>QEMU</code> <code>Playwright</code>
+    </td>
+  </tr>
+</table>
 
-<p>
+<p align="center">
   <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img src="assets/buttons/estudo-de-caso.svg" width="198" height="44" alt="Estudo de caso do Purple Talent" /></a>
   <a href="https://github.com/Breno-J-Oliveira/CTI-PurpleTalent"><img src="assets/buttons/codigo.svg" width="130" height="44" alt="Código do Purple Talent no GitHub" /></a>
 </p>
@@ -415,18 +439,30 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <a href="https://breno-oliveira.vercel.app/projetos/zenith/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/projects/covers/zenith-narrow.svg" />
-    <img src="assets/projects/covers/zenith.svg" alt="Zenith. Workspace pessoal de produtividade para tarefas, metas, rotinas e calendário." width="100%" />
+    <img src="assets/projects/covers/zenith.svg" alt="Zenith, workspace de produtividade para tarefas, metas, rotinas e calendário." width="100%" />
   </picture>
 </a>
 
-<p>
-  <sub><b>STATUS</b></sub><br />Em desenvolvimento<br /><br />
-  <sub><b>TECNOLOGIAS</b></sub><br /><code>Next.js</code> <code>NestJS</code> <code>TypeScript</code> <code>Prisma</code> <code>Turborepo</code><br /><br />
-  <sub><b>MINHA CONTRIBUIÇÃO</b></sub><br />Projeto pessoal organizado como monorepo (Turborepo), com front-end em Next.js e back-end em NestJS.<br /><br />
-  <sub><b>DESTAQUE TÉCNICO</b></sub><br />Autenticação integrada ao NexusAuth e recursos de IA com Gemini (resumo diário e chat).
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <sub><b>MINHA ATUAÇÃO</b></sub>
+      <p>Projeto pessoal em monorepo, com interface em Next.js e back-end em NestJS.</p>
+    </td>
+    <td width="42%" valign="top">
+      <sub><b>DESTAQUE TÉCNICO</b></sub>
+      <p>Integração com o NexusAuth e recursos com Gemini, como resumo diário e chat.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub><b>TECNOLOGIAS</b></sub><br />
+      <code>Next.js</code> <code>NestJS</code> <code>TypeScript</code> <code>Prisma</code> <code>Turborepo</code>
+    </td>
+  </tr>
+</table>
 
-<p>
+<p align="center">
   <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="assets/buttons/estudo-de-caso.svg" width="198" height="44" alt="Estudo de caso do Zenith" /></a>
   <a href="https://github.com/Breno-J-Oliveira/Zenith"><img src="assets/buttons/codigo.svg" width="130" height="44" alt="Código do Zenith no GitHub" /></a>
 </p>
@@ -436,24 +472,35 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/projects/covers/nexusauth-narrow.svg" />
-    <img src="assets/projects/covers/nexusauth.svg" alt="NexusAuth. Serviço pessoal de autenticação e autorização, com login, sessões e permissões por papel." width="100%" />
+    <img src="assets/projects/covers/nexusauth.svg" alt="NexusAuth, serviço pessoal de autenticação e autorização com login, sessões e permissões por papel." width="100%" />
   </picture>
 </a>
 
-<p>
-  <sub><b>STATUS</b></sub><br />Em andamento<br /><br />
-  <sub><b>TECNOLOGIAS</b></sub><br /><code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Docker</code> <code>Jest</code><br /><br />
-  <sub><b>MINHA CONTRIBUIÇÃO</b></sub><br />Projeto pessoal e individual.<br /><br />
-  <sub><b>DESTAQUE TÉCNICO</b></sub><br />JWT RS256 validado via JWKS, OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <sub><b>MINHA ATUAÇÃO</b></sub>
+      <p>Projeto pessoal e individual para centralizar login, sessões e controle de acesso por papel.</p>
+    </td>
+    <td width="42%" valign="top">
+      <sub><b>DESTAQUE TÉCNICO</b></sub>
+      <p>JWT RS256 validado com JWKS, OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <sub><b>TECNOLOGIAS</b></sub><br />
+      <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code> <code>Docker</code> <code>Jest</code>
+    </td>
+  </tr>
+</table>
 
-<p>
+<p align="center">
   <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="assets/buttons/estudo-de-caso.svg" width="198" height="44" alt="Estudo de caso do NexusAuth" /></a>
   <a href="https://github.com/Breno-J-Oliveira/NexusAuth"><img src="assets/buttons/codigo.svg" width="130" height="44" alt="Código do NexusAuth no GitHub" /></a>
 </p>
 
 ---
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Breno-J-Oliveira&color=5B3FA0&labelColor=2A0245&style=flat-square&label=VISITANTES" alt="Contador de visitantes do perfil" />
 </p>
