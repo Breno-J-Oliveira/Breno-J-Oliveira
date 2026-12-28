@@ -1,7 +1,9 @@
 <!-- ======================================================================
      README — BRENO J. OLIVEIRA · Software Engineer
      Galaxy Dark Luxury Theme · Perfil atualizado
-     Paleta: Cyan #00f5ff · Purple #b44fff · Gold #ffd700 · Green #00ff88
+     Paleta azul-marinho · fundo #0B1728 · superfície #10243B · texto #F3F8FF
+     Versão clara: fundo #EAF3FC · superfície #214567 · texto #F3F8FF
+     Referência: docs/paleta.md · Texto animado preservado em #00F5FF
      ====================================================================== -->
 
 <!-- ======================== HEADER (dark/light SVG) ======================== -->
@@ -17,11 +19,11 @@
 <!-- ======================== CREDENTIAL BADGES ======================== -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8E%93_SENAI-Desenvolvimento_de_Sistemas-ffd700?style=flat-square&amp;labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/SENAI-Desenvolvimento_de_Sistemas-28557C?style=flat-square&amp;labelColor=172E49" alt="SENAI · Desenvolvimento de Sistemas" />
   &nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Brasil-Santo_Andr%C3%A9%2C_SP-00f5ff?style=flat-square&amp;labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/Brasil-Santo_Andr%C3%A9%2C_SP-28557C?style=flat-square&amp;labelColor=172E49" alt="Santo André, SP, Brasil" />
   &nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%92%BC_Status-Aberto_a_oportunidades-00ff88?style=flat-square&amp;labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/Status-Aberto_a_oportunidades-28557C?style=flat-square&amp;labelColor=172E49" alt="Aberto a oportunidades" />
 </p>
 
 <!-- ======================== TYPING SVG ======================== -->
@@ -34,31 +36,31 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brenojoliveira/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&amp;logo=linkedin&amp;logoColor=00f5ff&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/LinkedIn-1C3D5E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="https://github.com/Breno-J-Oliveira" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&amp;logo=github&amp;logoColor=b44fff&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/GitHub-1C3D5E?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="https://www.instagram.com/brenoov" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&amp;logo=instagram&amp;logoColor=ff2d78&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/Instagram-1C3D5E?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="https://x.com/BrenoJOliveira_" target="_blank">
-    <img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&amp;logo=x&amp;logoColor=a0a0b0&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/X-1C3D5E?style=for-the-badge&amp;logo=x&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="mailto:breno.emailsenai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&amp;logo=gmail&amp;logoColor=00ff88&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/Email-1C3D5E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="https://breno-oliveira.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-0d0d0d?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=ffd700&amp;labelColor=0d0d0d" height="42">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-1C3D5E?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=white&amp;labelColor=1C3D5E" height="42">
   </a>
   <a href="https://github.com/Breno-J-Oliveira/Breno-J-Oliveira/raw/refs/heads/main/assets/curriculo/Breno-Oliveira-CV.pdf?download=1">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-ffd700?style=for-the-badge&amp;labelColor=0d0d0d" height="42" alt="Baixar currículo em PDF" />
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-28557C?style=for-the-badge&amp;labelColor=1C3D5E" height="42" alt="Baixar currículo em PDF" />
   </a>
 </p>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" />
 
 <br>
 
@@ -76,7 +78,7 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -103,7 +105,7 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -127,7 +129,7 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -237,7 +239,7 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -270,7 +272,7 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -319,7 +321,7 @@ Os quatro projetos que melhor representam meu trabalho com aplicações web, API
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -346,7 +348,7 @@ Os quatro projetos que melhor representam meu trabalho com aplicações web, API
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" alt="" />
 
 <br>
 
@@ -370,7 +372,7 @@ Os quatro projetos que melhor representam meu trabalho com aplicações web, API
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:00f5ff,b44fff&amp;height=2&amp;section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient:1C3D5E,79B9F2&amp;height=2&amp;section=header" />
 
 <br>
 
@@ -381,5 +383,5 @@ Os quatro projetos que melhor representam meu trabalho com aplicações web, API
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient:00f5ff,b44fff&amp;height=120&amp;section=footer&amp;text=Obrigado%20pela%20visita!&amp;fontSize=18&amp;fontAlignY=70&amp;fontColor=a0a0b0&amp;animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient:1C3D5E,79B9F2&amp;height=120&amp;section=footer&amp;text=Obrigado%20pela%20visita!&amp;fontSize=18&amp;fontAlignY=70&amp;fontColor=a0a0b0&amp;animation=fadeIn" />
 </p>
