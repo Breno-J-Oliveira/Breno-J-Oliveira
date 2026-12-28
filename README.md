@@ -368,8 +368,6 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 
 ## 05 · Projetos em *destaque*
 
-<p><sub>Quatro projetos que mostram meu trabalho com produtos web, APIs e segurança, da ideia à implementação.</sub></p>
-
 <a href="https://breno-oliveira.vercel.app/projetos/nexly/">
   <picture>
     <source media="(max-width: 700px)" srcset="assets/projects/covers/nexly-narrow.svg" />
@@ -380,12 +378,12 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <table align="center" width="100%">
   <tr>
     <td width="58%" valign="top">
-      <sub><b>MINHA ATUAÇÃO</b></sub>
-      <p>Atuei principalmente no back-end, desenvolvendo APIs e regras de negócio para conectar agenda, estoque e vendas. O fluxo inclui a baixa de insumos ao concluir um atendimento, além de autenticação e isolamento de dados por empresa.</p>
+      <sub><b>MINHA CONTRIBUIÇÃO</b></sub>
+      <p>Atuei principalmente no back-end, criando APIs e regras de negócio para agenda, estoque e vendas. Ao concluir um atendimento, o sistema registra a baixa dos insumos e mantém esses fluxos conectados.</p>
     </td>
     <td width="42%" valign="top">
       <sub><b>DESTAQUE TÉCNICO</b></sub>
-      <p>Políticas RLS no PostgreSQL para manter os dados de cada empresa isolados.</p>
+      <p>O PostgreSQL aplica RLS para manter os dados de cada empresa separados e protegidos.</p>
     </td>
   </tr>
   <tr>
@@ -413,12 +411,12 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <table align="center" width="100%">
   <tr>
     <td width="58%" valign="top">
-      <sub><b>MINHA ATUAÇÃO</b></sub>
-      <p>Contribuí para o desenvolvimento da plataforma em uma equipe de cinco pessoas, reunindo vagas, candidaturas e desafios de cibersegurança.</p>
+      <sub><b>MINHA CONTRIBUIÇÃO</b></sub>
+      <p>Em uma equipe de cinco pessoas, participei do desenvolvimento da plataforma acadêmica, que reúne vagas, candidaturas e desafios práticos de cibersegurança.</p>
     </td>
     <td width="42%" valign="top">
       <sub><b>DESTAQUE TÉCNICO</b></sub>
-      <p>Laboratórios com QEMU e Ubuntu para desafios práticos em ambientes virtuais descartáveis.</p>
+      <p>Desafios executados em laboratórios Ubuntu descartáveis, provisionados com QEMU e avaliados por mentores.</p>
     </td>
   </tr>
   <tr>
@@ -446,12 +444,12 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <table align="center" width="100%">
   <tr>
     <td width="58%" valign="top">
-      <sub><b>MINHA ATUAÇÃO</b></sub>
-      <p>Projeto pessoal em monorepo, com interface em Next.js e back-end em NestJS.</p>
+      <sub><b>MINHA CONTRIBUIÇÃO</b></sub>
+      <p>Estruturei o projeto individual em um monorepo, com interface em Next.js e serviços de back-end em NestJS.</p>
     </td>
     <td width="42%" valign="top">
       <sub><b>DESTAQUE TÉCNICO</b></sub>
-      <p>Integração com o NexusAuth e recursos com Gemini, como resumo diário e chat.</p>
+      <p>Integração com o NexusAuth e recursos do Gemini para resumo diário e chat.</p>
     </td>
   </tr>
   <tr>
@@ -479,12 +477,12 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 <table align="center" width="100%">
   <tr>
     <td width="58%" valign="top">
-      <sub><b>MINHA ATUAÇÃO</b></sub>
-      <p>Projeto pessoal e individual para centralizar login, sessões e controle de acesso por papel.</p>
+      <sub><b>MINHA CONTRIBUIÇÃO</b></sub>
+      <p>Desenvolvo uma API independente para centralizar autenticação, sessões e permissões de acesso por papel.</p>
     </td>
     <td width="42%" valign="top">
       <sub><b>DESTAQUE TÉCNICO</b></sub>
-      <p>JWT RS256 validado com JWKS, OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.</p>
+      <p>JWT RS256 validado via JWKS, login OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.</p>
     </td>
   </tr>
   <tr>
