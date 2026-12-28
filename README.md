@@ -40,13 +40,13 @@
 
 ## 01 · Sobre mim
 
-Sou **Breno J. Oliveira**, desenvolvedor de software de Santo André, SP. Concluí o Técnico em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer, em dezembro de 2026, e busco minha primeira oportunidade em tecnologia, com interesse em desenvolvimento de software e análise de sistemas.
+Sou **Breno J. Oliveira**, de Santo André, SP. Concluí o Técnico em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer e busco minha primeira oportunidade profissional em tecnologia, especialmente em desenvolvimento de software e análise de sistemas.
 
-Meu foco é **Back-end e Full Stack**. Trabalho com **TypeScript, Node.js, NestJS, React, Next.js e PostgreSQL**, desenvolvendo APIs, integrações e aplicações web com atenção às regras de negócio e à segurança.
+Tenho interesse em **Back-end e Full Stack** e venho trabalhando com **TypeScript, Node.js, NestJS, React, Next.js e PostgreSQL**. Gosto de entender o problema, transformar regras de negócio em APIs e conectar essas APIs a interfaces e serviços.
 
-Na formação do SENAI, aprendi a construir sistemas em equipe, da compreensão dos requisitos à implementação. No **Nexly**, meu TCC aprovado, atuei principalmente no back-end de uma aplicação multiempresa que conecta agenda, estoque e vendas, com isolamento de dados por empresa usando RLS no PostgreSQL. Também desenvolvo o **NexusAuth**, um serviço de autenticação, e o **Zenith**, um workspace de produtividade.
- 
-Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cinco pessoas. Organizo prioridades, acompanho entregas e estruturei um fluxo de trabalho em que o volume mensal de materiais entregues dobrou e o retrabalho diminuiu cerca de 50%.
+No **Nexly**, meu TCC aprovado, participei da construção de uma solução multiempresa para agenda, estoque e vendas, com isolamento de dados por empresa usando RLS no PostgreSQL. No SENAI, também aprendi a planejar e construir sistemas em equipe. Hoje sigo desenvolvendo o **NexusAuth**, voltado à autenticação, e o **Zenith**, um workspace de produtividade.
+
+Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cinco pessoas. Organizo prioridades e acompanho cada entrega. O fluxo de trabalho que estruturei dobrou o volume mensal de materiais entregues e reduziu o retrabalho em cerca de 50%.
 <sub><b>EM FOCO</b></sub>
 
 <p>
@@ -60,15 +60,15 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 
 ## 02 · O que me *diferencia*
 
-- **Back-end e integrações:** desenvolvimento de APIs REST, regras de negócio e integração entre serviços.
-- **Desenvolvimento Full Stack:** interfaces com React e Next.js conectadas a APIs e serviços de back-end.
-- **Segurança de aplicações:** autenticação, autorização e controle de acesso com JWT, JWKS, OAuth, RBAC e RLS.
-- **Dados e persistência:** modelagem relacional e uso de PostgreSQL, MySQL, SQLite, Redis e Prisma.
-- **Qualidade de software:** testes com Jest, Vitest, Playwright e unittest, além de documentação técnica.
-- **Liderança e colaboração:** coordenação de equipe na Axtron.IO e participação em projetos acadêmicos desenvolvidos em grupo.
+- **APIs e integrações:** desenvolvo APIs REST e implemento regras de negócio para conectar serviços e organizar fluxos.
+- **Do back-end à interface:** conecto aplicações em React e Next.js a serviços de back-end para criar funcionalidades completas.
+- **Segurança aplicada:** trabalho com autenticação, autorização e controle de acesso usando JWT, JWKS, OAuth, RBAC e RLS.
+- **Dados bem estruturados:** modelo e persisto dados com PostgreSQL, MySQL, SQLite, Redis e Prisma.
+- **Qualidade na entrega:** escrevo testes com Jest, Vitest, Playwright e unittest e documento APIs e decisões técnicas.
+- **Organização e colaboração:** na Axtron.IO, coordeno pessoas e demandas; nos projetos acadêmicos, colaboro para tirar as soluções do papel.
 ## 03 · Tech Stack *completo*
 
-<sub>Uma visão organizada das linguagens, frameworks, ferramentas e conceitos que já utilizei ou estudei. Meu grau de experiência varia conforme a tecnologia; os destaques acima mostram meu foco atual.</sub>
+<sub>Uma seleção organizada das linguagens, tecnologias e ferramentas que já estudei ou usei em projetos. Minha familiaridade varia entre os itens; os destaques acima mostram onde concentro meus estudos e minha prática hoje.</sub>
 
 <details open>
 <summary><b>Linguagens de programação</b> <sub>· 13</sub></summary>
