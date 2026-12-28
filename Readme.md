@@ -280,81 +280,42 @@
 
 <br>
 
-<p align="center">
-  <a href="https://breno-oliveira.vercel.app/projetos/nexly/"><img width="49%" src="./assets/projects/nexly.jpg" alt="Nexly" /></a>
-  <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img width="49%" src="./assets/projects/purple-talent.jpg" alt="Purple Talent" /></a>
-  <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img width="49%" src="./assets/projects/zenith.svg" alt="Zenith" /></a>
-  <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img width="49%" src="./assets/projects/nexusauth.jpg" alt="NexusAuth" /></a>
-</p>
+Os quatro projetos que melhor representam meu trabalho com aplicações web, APIs e segurança. Abra uma imagem para conhecer o estudo de caso ou acesse o código no GitHub.
 
-<h3 align="center"><img src="https://img.shields.io/badge/TCC_aprovado-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00ff88" alt="TCC aprovado" /> &nbsp;Nexly</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=typescript&amp;logoColor=00f5ff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=nestjs&amp;logoColor=b44fff" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=nextdotjs&amp;logoColor=ffd700" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00ff88&amp;logo=postgresql&amp;logoColor=00ff88" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=prisma&amp;logoColor=00f5ff" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Redis-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=redis&amp;logoColor=b44fff" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=docker&amp;logoColor=ffd700" alt="Docker" />
-</p>
-
-<p align="center">Sistema de gestão para barbearias, com agenda, estoque e ponto de venda integrados.</p>
-
-<p align="center"><a href="https://breno-oliveira.vercel.app/projetos/nexly/"><img src="https://img.shields.io/badge/Estudo_de_caso-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=googlechrome&amp;logoColor=ffd700" alt="Estudo de caso" /></a> &nbsp; <a href="https://github.com/Breno-J-Oliveira/Nexly"><img src="https://img.shields.io/badge/C%C3%B3digo-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=github&amp;logoColor=b44fff" alt="Código" /></a></p>
-
-<br>
-
-<h3 align="center"><img src="https://img.shields.io/badge/Projeto_acad%C3%AAmico-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff" alt="Projeto acadêmico" /> &nbsp;Purple Talent</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=python&amp;logoColor=00f5ff" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=flask&amp;logoColor=b44fff" alt="Flask" />
-  <img src="https://img.shields.io/badge/SQLite-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=sqlite&amp;logoColor=ffd700" alt="SQLite" />
-  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00ff88&amp;logo=javascript&amp;logoColor=00ff88" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/QEMU-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=qemu&amp;logoColor=00f5ff" alt="QEMU" />
-  <img src="https://img.shields.io/badge/Playwright-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=playwright&amp;logoColor=b44fff" alt="Playwright" />
-</p>
-
-<p align="center">Plataforma acadêmica de recrutamento em cibersegurança com vagas e desafios práticos.</p>
-
-<p align="center"><a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img src="https://img.shields.io/badge/Estudo_de_caso-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=googlechrome&amp;logoColor=ffd700" alt="Estudo de caso" /></a> &nbsp; <a href="https://github.com/Breno-J-Oliveira/CTI-PurpleTalent"><img src="https://img.shields.io/badge/C%C3%B3digo-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=github&amp;logoColor=b44fff" alt="Código" /></a></p>
-
-<br>
-
-<h3 align="center"><img src="https://img.shields.io/badge/Em_desenvolvimento-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700" alt="Em desenvolvimento" /> &nbsp;Zenith</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=typescript&amp;logoColor=00f5ff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=nextdotjs&amp;logoColor=b44fff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=nestjs&amp;logoColor=ffd700" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Prisma-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00ff88&amp;logo=prisma&amp;logoColor=00ff88" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Turborepo-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=turborepo&amp;logoColor=00f5ff" alt="Turborepo" />
-</p>
-
-<p align="center">Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
-
-<p align="center"><a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="https://img.shields.io/badge/Estudo_de_caso-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=googlechrome&amp;logoColor=ffd700" alt="Estudo de caso" /></a> &nbsp; <a href="https://github.com/Breno-J-Oliveira/Zenith"><img src="https://img.shields.io/badge/C%C3%B3digo-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=github&amp;logoColor=b44fff" alt="Código" /></a></p>
-
-<br>
-
-<h3 align="center"><img src="https://img.shields.io/badge/Projeto_pessoal-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff" alt="Projeto pessoal" /> &nbsp;NexusAuth</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff&amp;logo=typescript&amp;logoColor=00f5ff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=nestjs&amp;logoColor=b44fff" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=postgresql&amp;logoColor=ffd700" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00ff88&amp;logo=redis&amp;logoColor=00ff88" alt="Redis" />
-  <img src="https://img.shields.io/badge/JWT-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=00f5ff" alt="JWT" />
-  <img src="https://img.shields.io/badge/JWKS-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff" alt="JWKS" />
-  <img src="https://img.shields.io/badge/Jest-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=jest&amp;logoColor=ffd700" alt="Jest" />
-</p>
-
-<p align="center">Serviço de autenticação e autorização com sessões, tokens JWT e validação via JWKS.</p>
-
-<p align="center"><a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="https://img.shields.io/badge/Estudo_de_caso-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=ffd700&amp;logo=googlechrome&amp;logoColor=ffd700" alt="Estudo de caso" /></a> &nbsp; <a href="https://github.com/Breno-J-Oliveira/NexusAuth"><img src="https://img.shields.io/badge/C%C3%B3digo-0d0d0d?style=flat-square&amp;labelColor=0d0d0d&amp;color=0d0d0d&amp;fontColor=b44fff&amp;logo=github&amp;logoColor=b44fff" alt="Código" /></a></p>
-
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/nexly/"><img src="./assets/projects/nexly.jpg" alt="Nexly" width="100%"></a>
+      <h3>Nexly</h3>
+      <p>Sistema de gestão para barbearias, com agenda, estoque e ponto de venda integrados.</p>
+      <p><sub>Next.js · NestJS · TypeScript · PostgreSQL</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/nexly/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Nexly">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img src="./assets/projects/purple-talent.jpg" alt="Purple Talent" width="100%"></a>
+      <h3>Purple Talent</h3>
+      <p>Plataforma acadêmica de recrutamento em cibersegurança com vagas e desafios práticos.</p>
+      <p><sub>Python · Flask · SQLite · JavaScript · QEMU</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/purple-talent/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/CTI-PurpleTalent">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.svg" alt="Zenith" width="100%"></a>
+      <h3>Zenith</h3>
+      <p>Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
+      <p><sub>Next.js · NestJS · TypeScript · Turborepo</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/zenith/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Zenith">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="./assets/projects/nexusauth.jpg" alt="NexusAuth" width="100%"></a>
+      <h3>NexusAuth</h3>
+      <p>Serviço de autenticação e autorização com sessões, tokens JWT e validação via JWKS.</p>
+      <p><sub>NestJS · PostgreSQL · Redis · JWT</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/nexusauth/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/NexusAuth">Código</a></p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
