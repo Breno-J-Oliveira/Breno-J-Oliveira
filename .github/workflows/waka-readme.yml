@@ -31,7 +31,7 @@ jobs:
         run: node --test scripts/wakatime.test.mjs
       - name: Atualizar cartão
         env:
-          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN || secrets.WAKATIME_API_KEY }}
         run: node scripts/wakatime.mjs
       - name: Publicar imagem
         run: |
