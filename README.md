@@ -104,6 +104,7 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
     </td>
   </tr>
 </table>
+
 ## 03 · Tech Stack *completo*
 
 <details open>
