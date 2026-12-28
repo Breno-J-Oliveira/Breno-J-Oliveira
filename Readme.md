@@ -20,9 +20,66 @@ Sou Breno J. Oliveira, de Santo André, SP. Concluí o Técnico em Desenvolvimen
 
 Busco minha primeira oportunidade em desenvolvimento de software, com interesse em back-end e aplicações full stack. Nos projetos, trabalho com APIs, bancos de dados e interfaces, cuidando da integração entre as partes e da documentação das decisões.
 
+## Linguagens e tecnologias
+
+<p align="center">
+  <img src="./assets/profile/tech-stack.svg" alt="Linguagens em foco — TypeScript, JavaScript, Python e SQL" width="100%">
+</p>
+
+### Linguagens e fundamentos
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-B99A13?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/HTML5-C94F24?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-2965C4?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+</p>
+
+### Back-end e APIs
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-44883E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/NestJS-C82B48?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white" alt="NestJS">
+  <img src="https://img.shields.io/badge/Flask-333333?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Express-444444?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express">
+</p>
+
+### Front-end
+
+<p>
+  <img src="https://img.shields.io/badge/React-167D95?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-222222?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-167D95?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+</p>
+
+### Dados e autenticação
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-B92B24?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/SQLite-3476A4?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Prisma-364152?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/JWT-773A91?style=for-the-badge&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT">
+</p>
+
+### Entrega e ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Git-C64B34?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2974B9?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Docker-1676B8?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/QEMU-A55219?style=for-the-badge&amp;logo=qemu&amp;logoColor=white" alt="QEMU">
+  <img src="https://img.shields.io/badge/Vercel-222222?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
+</p>
+
+As tecnologias acima aparecem nos meus projetos e estudos. O portfólio reúne os contextos de uso e os detalhes de cada trabalho.
+
 ## Projetos em destaque
 
-Os cartões levam aos estudos de caso do portfólio. Cada projeto também tem acesso ao código e à documentação no GitHub.
+Os quatro projetos que melhor representam meu trabalho com aplicações web, APIs e segurança. Abra uma imagem para conhecer o estudo de caso ou acesse o código no GitHub.
 
 <table>
   <tr>
@@ -34,22 +91,6 @@ Os cartões levam aos estudos de caso do portfólio. Cada projeto também tem ac
       <p><a href="https://breno-oliveira.vercel.app/projetos/nexly/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Nexly">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.jpg" alt="Zenith" width="100%"></a>
-      <h3>Zenith</h3>
-      <p>Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
-      <p><sub>Next.js · NestJS · TypeScript · Turborepo</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/zenith/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Zenith">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="./assets/projects/nexusauth.jpg" alt="NexusAuth" width="100%"></a>
-      <h3>NexusAuth</h3>
-      <p>Serviço de autenticação e autorização com sessões, tokens JWT e validação via JWKS.</p>
-      <p><sub>NestJS · PostgreSQL · Redis · JWT</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/nexusauth/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/NexusAuth">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img src="./assets/projects/purple-talent.jpg" alt="Purple Talent" width="100%"></a>
       <h3>Purple Talent</h3>
       <p>Plataforma acadêmica de recrutamento em cibersegurança com vagas e desafios práticos.</p>
@@ -59,141 +100,21 @@ Os cartões levam aos estudos de caso do portfólio. Cada projeto também tem ac
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/isobara/"><img src="./assets/projects/isobara.jpg" alt="Isobara Weather" width="100%"></a>
-      <h3>Isobara Weather</h3>
-      <p>Painel meteorológico e CLI com previsões, qualidade do ar e avisos do INMET.</p>
-      <p><sub>Python · Open-Meteo · JavaScript · PWA · No AI</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/isobara/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/isobara-weather">Código</a></p>
+      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.jpg" alt="Zenith" width="100%"></a>
+      <h3>Zenith</h3>
+      <p>Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
+      <p><sub>Next.js · NestJS · TypeScript · Turborepo</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/zenith/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Zenith">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/keeper/"><img src="./assets/projects/keeper.jpg" alt="KEEPER" width="100%"></a>
-      <h3>KEEPER</h3>
-      <p>Sistema acadêmico de controle de acesso com leitura de placas, QR Code e verificação facial.</p>
-      <p><sub>Python · Flet · SQLite · OpenCV · No AI</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/keeper/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/KEEPER">Código</a></p>
+      <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="./assets/projects/nexusauth.jpg" alt="NexusAuth" width="100%"></a>
+      <h3>NexusAuth</h3>
+      <p>Serviço de autenticação e autorização com sessões, tokens JWT e validação via JWKS.</p>
+      <p><sub>NestJS · PostgreSQL · Redis · JWT</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/nexusauth/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/NexusAuth">Código</a></p>
     </td>
   </tr>
 </table>
-
-## Outros projetos e trabalhos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/arqon/"><img src="./assets/projects/arqon.jpg" alt="ARQON" width="100%"></a>
-      <h3>ARQON</h3>
-      <p>Plataforma acadêmica de locação com catálogo, autenticação e painel administrativo.</p>
-      <p><sub>PHP · MySQL · JavaScript · MVC</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/arqon/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/PROJETO-ARQUON">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/apice/"><img src="./assets/projects/apice.jpg" alt="Ápice" width="100%"></a>
-      <h3>Ápice</h3>
-      <p>Planejador de estudos com objetivos e organização semanal para ENEM e tecnologia.</p>
-      <p><sub>Planejamento · Interface web</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/apice/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/apice">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/coding-agent-harness/"><img src="./assets/projects/coding-agent-harness.jpg" alt="Coding Agent Harness" width="100%"></a>
-      <h3>Coding Agent Harness</h3>
-      <p>Fluxo para orientar Codex e Claude Code com perfis, skills, fila e critérios de aceite.</p>
-      <p><sub>Python · Codex · Claude Code</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/coding-agent-harness/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/coding_agent_harness">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/senai-bank/"><img src="./assets/projects/senai-bank.jpg" alt="SENAI Bank" width="100%"></a>
-      <h3>SENAI Bank</h3>
-      <p>Aplicativo educacional de finanças com painel, lançamentos e extrato local. A imagem é ilustrativa.</p>
-      <p><sub>React Native · Expo · SQLite</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/senai-bank/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/bank-senai">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/plano-testes-software/"><img src="./assets/projects/plano-testes-software.jpg" alt="Plano de Testes de Software &amp; GOT" width="100%"></a>
-      <h3>Plano de Testes de Software &amp; GOT</h3>
-      <p>Plano e matriz GOT para testar regras de desconto, frete e validação de um checkout.</p>
-      <p><sub>JavaScript · Node.js · Testes de caixa preta · No AI</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/plano-testes-software/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Plano-de-Testes-de-Software-GOT">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/sistemx/"><img src="./assets/projects/sistemx.jpg" alt="SistemX" width="100%"></a>
-      <h3>SistemX</h3>
-      <p>Painel de inventário com API de produtos, persistência e indicadores de estoque.</p>
-      <p><sub>Node.js · Express · SQLite</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/sistemx/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/SISTEMA-DE-PRODUTOS">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/studentid/"><img src="./assets/projects/studentid.jpg" alt="StudentID" width="100%"></a>
-      <h3>StudentID</h3>
-      <p>Protótipo mobile de identificação estudantil com prévia do nome e curso em tempo real.</p>
-      <p><sub>React Native · Expo · JavaScript · No AI</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/studentid/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/StudentID">Código</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/saeb/"><img src="./assets/projects/saeb.jpg" alt="EscolaConecta · SAEB" width="100%"></a>
-      <h3>EscolaConecta · SAEB</h3>
-      <p>Sistema escolar para cadastrar alunos, responsáveis e agendar reuniões.</p>
-      <p><sub>PHP · MySQL · HTML · CSS · No AI</sub></p>
-      <p><a href="https://breno-oliveira.vercel.app/projetos/saeb/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/SAEB">Código</a></p>
-    </td>
-  </tr>
-</table>
-
-## Índice de projetos e estudos
-
-<details>
-<summary>Ver os demais projetos e exercícios</summary>
-
-### Projetos
-
-- [Algoritmos em Python](https://breno-oliveira.vercel.app/projetos/estudos-python/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-python)
-- [Portfólio Galáxia](https://breno-oliveira.vercel.app/projetos/cosmos/) · [Código](https://github.com/Breno-J-Oliveira/Portfolio-Galaxia)
-- [Bank24Horas](https://breno-oliveira.vercel.app/projetos/bank24horas/) · [Código](https://github.com/Breno-J-Oliveira/Bank24Horas)
-- [CAPITAL](https://breno-oliveira.vercel.app/projetos/capital/) · [Código](https://github.com/Breno-J-Oliveira/CAPITAL)
-- [NexusTech](https://breno-oliveira.vercel.app/projetos/nexustech/) · [Código](https://github.com/Breno-J-Oliveira/NexusTech)
-- [Arduino](https://breno-oliveira.vercel.app/projetos/arduino/) · [Código](https://github.com/Breno-J-Oliveira/_projetos-arduino)
-- [Orbitek](https://breno-oliveira.vercel.app/projetos/orbitek/) · [Código](https://github.com/Breno-J-Oliveira/Uniao_Quimica-Orbitek)
-- [SENAI PCD](https://breno-oliveira.vercel.app/projetos/senai-pcd/) · [Código](https://github.com/Breno-J-Oliveira/Sitesenaipcd)
-- [Itaú](https://breno-oliveira.vercel.app/projetos/itau/) · [Código](https://github.com/Breno-J-Oliveira/Projeto_ItaU)
-
-### Cursos e exercícios
-
-- [Max Titanium](https://breno-oliveira.vercel.app/projetos/max-titanium/) · [Código](https://github.com/Breno-J-Oliveira/SiteMaxtitanium)
-- [SAPIENS](https://breno-oliveira.vercel.app/projetos/sapiens/) · [Código](https://github.com/Breno-J-Oliveira/Projeto-SAPIENS)
-- [Java](https://breno-oliveira.vercel.app/projetos/estudos-java/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-java)
-- [Lógica de programação](https://breno-oliveira.vercel.app/projetos/estudos-logica/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-logica)
-- [Node.js](https://breno-oliveira.vercel.app/projetos/estudos-nodejs/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-nodejs)
-- [PHP](https://breno-oliveira.vercel.app/projetos/estudos-php/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-php)
-- [HTML e CSS](https://breno-oliveira.vercel.app/projetos/html-css/) · [Código](https://github.com/Breno-J-Oliveira/_projetos-html-css)
-- [FizzBuzz](https://breno-oliveira.vercel.app/projetos/python-fizzbuzz/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-python)
-- [Lista dinâmica](https://breno-oliveira.vercel.app/projetos/estudos-javascript/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-javascript)
-
-</details>
-
-## Tecnologias e ferramentas
-
-**Foco atual** · TypeScript · Node.js · NestJS · React · Next.js · PostgreSQL
-
-<details>
-<summary>Ver tecnologias utilizadas e estudadas</summary>
-
-- **Linguagens** · TypeScript · JavaScript · Python · PHP · SQL · Bash · PowerShell · Java · C · C++ · C# · Portugol · Rust
-- **Frameworks e plataformas** · Node.js · NestJS · Express · React · Next.js · Tauri · Expo · Flet · Stripe · Open-Meteo · Flask
-- **Bancos e ORM** · PostgreSQL · MySQL · MariaDB · SQLite · Redis · IndexedDB · Prisma · Dexie.js · PDO · InnoDB · phpMyAdmin
-- **Segurança** · JWT RS256 · JWT · RS256 · JWKS · OAuth · Passport.js · Argon2id · bcrypt · RBAC · RLS · CORS · Rate limiting · LGPD · GDPR
-- **Frontend e UI** · PDF · HTML · CSS · Canvas 2D · UI · HTML5 · CSS3 · Tailwind CSS · Bootstrap · shadcn/ui · Zustand · React Hook Form · TanStack Query · TanStack Table · DOM · PWA · Figma · UI/UX · Motion Design · Framer Motion · Canvas API · Font Awesome · Jinja2 · Remotion
-- **DevOps e ferramentas** · Git · GitHub · Docker · GitHub Actions · CI/CD · Turborepo · Prometheus · Apache · XAMPP · Vercel · InfinityFree · Railway · GitHub Pages · DevSecOps · VS Code · Postman · Linux · Arch Linux · Microsoft Office · Excel · Vite · ESLint · Swagger · OpenAPI · QEMU · Ubuntu · Gunicorn · WSGI · PythonAnywhere
-- **Bibliotecas e testes** · Jest · Vitest · Supertest · Playwright · PHPUnit · Nodemailer · Zod · Axios · Fetch API · Chart.js · Recharts · Matplotlib · Leaflet · Cropper.js · particles.js · Discord.py · NumPy · Werkzeug · unittest
-- **Embedded e IoT** · Arduino · Raspberry Pi
-- **Arquitetura** · API REST · Algoritmos · Estruturas de dados · MVC · POO · SOLID · Design Patterns · Clean Code · Monorepo · Multi-tenancy · Microsserviços · APIs REST · JSON · CSV · TDD · Scrum · Design Thinking
-- **Inteligência artificial** · Gemini · ChatGPT · OpenAI Codex · Claude · NotebookLM · OpenCV · Tesseract OCR
-
-</details>
 
 ## Atividade no GitHub
 
