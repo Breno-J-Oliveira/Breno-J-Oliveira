@@ -100,7 +100,7 @@ Os quatro projetos que melhor representam meu trabalho com aplicações web, API
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.jpg" alt="Zenith" width="100%"></a>
+      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.svg" alt="Zenith" width="100%"></a>
       <h3>Zenith</h3>
       <p>Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
       <p><sub>Next.js · NestJS · TypeScript · Turborepo</sub></p>
