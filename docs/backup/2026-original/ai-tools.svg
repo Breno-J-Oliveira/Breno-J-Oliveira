@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
+  <title id="title">Inteligência artificial</title>
+  <desc id="desc">Ferramentas de IA para assistência, pesquisa e visão computacional.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#111523"/><stop offset="1" stop-color="#171126"/></linearGradient>
+    <linearGradient id="line" x2="1" y2="1"><stop stop-color="#53d9e9"/><stop offset="1" stop-color="#b383ff"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#625384" stroke-opacity=".2"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="188" rx="16" fill="url(#background)" stroke="#42365b"/>
+  <rect x="1" y="1" width="958" height="188" rx="16" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="28" y="37" fill="#bda6ff" font-family="Consolas,monospace" font-size="13" letter-spacing="2">IA / APLICAÇÕES</text>
+    <text x="26" y="86" fill="#f3f1ff" font-size="32" font-weight="700">Inteligência artificial</text>
+    <text x="28" y="119" fill="#bac3d8" font-size="16">Assistência ao desenvolvimento · Pesquisa · Visão computacional</text>
+    <path d="M28 149H470" stroke="url(#line)" stroke-width="2"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".8">
+    <path d="M710 42L773 64 837 38 899 74 851 120 781 144 716 110 710 42 716 110 773 64 781 144 837 38 851 120 899 74 773 64 851 120 716 110 837 38"/>
+    <path d="M710 42L837 38M781 144L899 74M716 110L851 120" opacity=".5"/>
+  </g>
+  <g fill="#a899ff" stroke="#d6caff" stroke-width="1.5">
+    <circle cx="710" cy="42" r="5"/><circle cx="773" cy="64" r="6"/><circle cx="837" cy="38" r="5"/>
+    <circle cx="899" cy="74" r="5"/><circle cx="851" cy="120" r="6"/><circle cx="781" cy="144" r="5"/><circle cx="716" cy="110" r="5"/>
+  </g>
+</svg>

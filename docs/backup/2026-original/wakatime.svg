@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img">
+  <title>Atividade de programação no WakaTime nos últimos 7 dias</title>
+  <defs><linearGradient id="accent"><stop stop-color="#4de1ee"/><stop offset="1" stop-color="#aa84ff"/></linearGradient></defs>
+  <rect width="960" height="370" rx="18" fill="#090e18"/>
+  <path d="M365 28V333" stroke="#26344a"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="36" y="49" fill="#4de1ee" font-size="15" letter-spacing="2">WAKATIME · 7 DIAS</text>
+  <text x="36" y="117" fill="#a8b7cc" font-size="16">Tempo registrado</text>
+  <text x="33" y="167" fill="#f1f5f9" font-size="42" font-weight="700">6h 08m</text>
+  <text x="36" y="219" fill="#a8b7cc" font-size="16">Média diária</text>
+  <text x="35" y="255" fill="#f1f5f9" font-size="26" font-weight="600">1h 13m</text>
+  <text x="405" y="49" fill="#aa84ff" font-size="15" letter-spacing="2">LINGUAGENS</text>
+  <text x="405" y="107" fill="#dbe6f4" font-size="15">Other</text>
+      <rect x="405" y="115" width="300" height="5" rx="2.5" fill="#233044"/>
+      <rect x="405" y="115" width="300" height="5" rx="2.5" fill="url(#accent)"/>
+      <text x="903" y="113" text-anchor="end" fill="#a8b7cc" font-size="14">6h 08m</text>
+  <text x="36" y="345" fill="#8292aa" font-size="12">Sincronizado em 2026-12-28 · UTC</text>
+  </g></svg>

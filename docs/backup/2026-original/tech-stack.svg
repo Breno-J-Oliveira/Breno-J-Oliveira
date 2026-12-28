@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="162" viewBox="0 0 960 162" role="img" aria-labelledby="title desc">
+  <title id="title">Linguagens em foco</title>
+  <desc id="desc">TypeScript, JavaScript, Python e SQL</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#080c13"/></linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#293548" stroke-opacity=".4"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="160" rx="16" fill="url(#bg)" stroke="#303b4d"/>
+  <rect x="1" y="1" width="958" height="160" rx="16" fill="url(#grid)" opacity=".55"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="24" y="29" fill="#8edfe9" font-family="Consolas,monospace" font-size="12" letter-spacing="2">STACK / LINGUAGENS EM FOCO</text>
+    <g transform="translate(24 48)">
+      <rect width="216" height="90" rx="10" fill="#131d2a" stroke="#314258"/>
+      <rect x="12" y="14" width="38" height="38" rx="7" fill="#183c5b"/>
+      <text x="31" y="39" text-anchor="middle" fill="#75baff" font-weight="700" font-size="18">TS</text>
+      <text x="60" y="33" fill="#f3f6fb" font-size="18" font-weight="700">TypeScript</text>
+      <text x="60" y="50" fill="#aebcd0" font-size="12">Aplicações web</text>
+      <path d="M14 72H202" stroke="#337dbb" stroke-width="2"/>
+    </g>
+    <g transform="translate(256 48)">
+      <rect width="216" height="90" rx="10" fill="#131d2a" stroke="#314258"/>
+      <rect x="12" y="14" width="38" height="38" rx="7" fill="#453b18"/>
+      <text x="31" y="39" text-anchor="middle" fill="#f7d96a" font-weight="700" font-size="18">JS</text>
+      <text x="60" y="33" fill="#f3f6fb" font-size="18" font-weight="700">JavaScript</text>
+      <text x="60" y="50" fill="#aebcd0" font-size="12">Interfaces e APIs</text>
+      <path d="M14 72H202" stroke="#d9b74e" stroke-width="2"/>
+    </g>
+    <g transform="translate(488 48)">
+      <rect width="216" height="90" rx="10" fill="#131d2a" stroke="#314258"/>
+      <rect x="12" y="14" width="38" height="38" rx="7" fill="#263b56"/>
+      <text x="31" y="39" text-anchor="middle" fill="#8dc9ff" font-weight="700" font-size="18">Py</text>
+      <text x="60" y="33" fill="#f3f6fb" font-size="18" font-weight="700">Python</text>
+      <text x="60" y="50" fill="#aebcd0" font-size="12">APIs e automação</text>
+      <path d="M14 72H202" stroke="#69a9dc" stroke-width="2"/>
+    </g>
+    <g transform="translate(720 48)">
+      <rect width="216" height="90" rx="10" fill="#131d2a" stroke="#314258"/>
+      <rect x="12" y="14" width="38" height="38" rx="7" fill="#343052"/>
+      <text x="31" y="39" text-anchor="middle" fill="#c2b2ff" font-weight="700" font-size="15">SQL</text>
+      <text x="60" y="33" fill="#f3f6fb" font-size="18" font-weight="700">SQL</text>
+      <text x="60" y="50" fill="#aebcd0" font-size="12">Dados e consultas</text>
+      <path d="M14 72H202" stroke="#a594f5" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

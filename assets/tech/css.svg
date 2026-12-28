@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="34" viewBox="0 0 80 34" role="img" aria-label="CSS">
+<title>CSS</title>
+<defs></defs>
+<rect x=".75" y=".75" width="78.5" height="32.5" rx="10" fill="#13002A" stroke="#4B2E83" stroke-width="1"/>
+<g transform="translate(14 9) scale(0.6666666666666666)"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z" fill="#8FA8F0"/></g>
+<text x="38" y="21.9" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#F1ECFF">CSS</text>
+</svg>

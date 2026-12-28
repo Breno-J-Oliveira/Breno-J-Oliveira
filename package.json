@@ -1,0 +1,16 @@
+{
+  "name": "breno-j-oliveira-profile",
+  "private": true,
+  "description": "Gerador de recursos visuais do README de perfil",
+  "scripts": {
+    "build:assets": "node scripts/build-assets.mjs",
+    "build:analytics": "node scripts/github-analytics.mjs",
+    "build:wakatime": "node scripts/wakatime.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "@octokit/graphql": "^8.1.1",
+    "simple-icons": "13.21.0",
+    "lucide-static": "0.468.0"
+  }
+}

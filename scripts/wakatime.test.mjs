@@ -38,3 +38,22 @@ test("repete quando o WakaTime está processando", async () => {
   assert.equal(calls, 2);
   assert.equal(data.total_seconds, 60);
 });
+
+test("calcula a distribuição percentual sobre todas as linguagens", () => {
+  const svg = renderStats({ total_seconds: 4000, daily_average: 600, languages: [
+    { name: "TypeScript", total_seconds: 3000 }, { name: "Python", total_seconds: 1000 }] }, new Date("2026-01-01T00:00:00Z"));
+  assert.match(svg, /75,0%/);
+  assert.match(svg, /25,0%/);
+  assert.doesNotMatch(svg, /apenas a categoria Other/);
+});
+test("avisa quando só a categoria Other foi identificada, sem inventar linguagens", () => {
+  const svg = renderStats({ total_seconds_including_other_language: 3600, daily_average_including_other_language: 600,
+    languages: [{ name: "Other", total_seconds: 3600 }] });
+  assert.match(svg, /apenas a categoria Other/);
+  assert.match(svg, /100,0%/);
+  assert.doesNotMatch(svg, /TypeScript|Python/);
+});
+test("o SVG não contém credenciais nem referências externas", () => {
+  const svg = renderStats({ total_seconds: 60, daily_average: 60, languages: [{ name: "Go", total_seconds: 60 }] });
+  assert.doesNotMatch(svg, /href=|token|Bearer/i);
+});

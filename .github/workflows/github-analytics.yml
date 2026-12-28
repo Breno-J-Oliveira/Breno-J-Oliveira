@@ -1,0 +1,49 @@
+name: GitHub Analytics · atualizar cartões
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/github-analytics.mjs
+      - .github/workflows/github-analytics.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-github-analytics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validar gerador
+        run: node --test scripts/github-analytics.test.mjs
+      - name: Gerar cartões
+        env:
+          # Token padrão do Actions: lê apenas dados públicos do perfil.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/github-analytics.mjs
+      - name: Publicar imagens
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/profile/github-activity.svg assets/profile/github-languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: atualiza analytics do GitHub"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
