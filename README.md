@@ -503,4 +503,4 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
   <img src="https://komarev.com/ghpvc/?username=Breno-J-Oliveira&color=5B3FA0&labelColor=2A0245&style=flat-square&label=VISITANTES" alt="Contador de visitantes do perfil" />
 </p>
 
-<p align="center"><sub>Obrigado pela visita. · <a href="https://breno-oliveira.vercel.app/">breno-oliveira.vercel.app</a></sub></p>
+
