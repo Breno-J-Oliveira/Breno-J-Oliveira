@@ -1,616 +1,218 @@
-<!-- ====================================================================== 
-     README — BRENO J. OLIVEIRA · Software Engineer
-     Galaxy Dark Luxury Theme · v6.0
-     Paleta: Cyan #00f5ff · Purple #b44fff · Gold #ffd700 · Green #00ff88
-     ====================================================================== -->
-
-<!-- ======================== HEADER (dark/light SVG) ======================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img alt="Breno J. Oliveira — Desenvolvimento de software" src="./dark.svg" width="100%">
+</picture>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="light.svg" />
-    <img alt="Breno J. Oliveira — Full Stack Developer" src="dark.svg" width="100%" />
-  </picture>
+  <a href="https://www.linkedin.com/in/brenojoliveira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Breno-J-Oliveira"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://www.instagram.com/brenoov"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/BrenoJOliveira_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
+  <a href="mailto:breno.emailsenai@gmail.com"><img src="https://img.shields.io/badge/E--mail-00A89D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail"></a>
+  <a href="https://breno-oliveira.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-6750A4?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfólio"></a>
+  <a href="https://github.com/Breno-J-Oliveira/Breno-J-Oliveira/raw/refs/heads/main/assets/curriculo/Breno-Oliveira-CV.pdf?download=1"><img src="https://img.shields.io/badge/Curr%C3%ADculo_PDF-B42318?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="Baixar currículo em PDF"></a>
 </p>
 
-<!-- ======================== CREDENTIAL BADGES ======================== -->
+## Sobre mim
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8E%93_SENAI-Desenvolvimento_de_Sistemas-ffd700?style=flat-square&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D_Brasil-S%C3%A3o_Paulo-00f5ff?style=flat-square&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%92%BC_Status-Aberto_a_oportunidades-00ff88?style=flat-square&labelColor=0d0d0d" />
-</p>
+Sou Breno J. Oliveira, de Santo André, SP. Concluí o Técnico em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer. Atualmente sou gerente de operações na Axtron.IO, onde coordeno uma equipe remota e acompanho as entregas de materiais digitais.
 
-<!-- ======================== TYPING SVG ======================== -->
+Busco minha primeira oportunidade em desenvolvimento de software, com interesse em back-end e aplicações full stack. Nos projetos, trabalho com APIs, bancos de dados e interfaces, cuidando da integração entre as partes e da documentação das decisões.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=2000&pause=1500&color=00F5FF&center=true&vCenter=true&width=900&lines=Building+Scalable+Backend+Systems;Designing+RESTful+APIs+%26+Microservices;Architecting+Multi-tenant+SaaS+Platforms;Engineering+High-Performance+Applications;Automating+CI/CD+Pipelines" />
-</p>
+## Projetos em destaque
 
-<!-- ======================== SOCIAL LINKS ======================== -->
+Os cartões levam aos estudos de caso do portfólio. Cada projeto também tem acesso ao código e à documentação no GitHub.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/brenojoliveira/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=00f5ff&labelColor=0d0d0d" height="42">
-  </a>
-  <a href="https://github.com/Breno-J-Oliveira" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=b44fff&labelColor=0d0d0d" height="42">
-  </a>
-  <a href="https://www.instagram.com/brenoov" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d0d0d?style=for-the-badge&logo=instagram&logoColor=ff2d78&labelColor=0d0d0d" height="42">
-  </a>
-  <a href="https://x.com/BrenoJOliveira_" target="_blank">
-    <img src="https://img.shields.io/badge/X-0d0d0d?style=for-the-badge&logo=x&logoColor=a0a0b0&labelColor=0d0d0d" height="42">
-  </a>
-  <a href="mailto:breno.emailsenai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=00ff88&labelColor=0d0d0d" height="42">
-  </a>
-  <a href="https://breno-j-oliveira.github.io/Zenith/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-0d0d0d?style=for-the-badge&logo=google-chrome&logoColor=ffd700&labelColor=0d0d0d" height="42">
-  </a>
-</p>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== ABOUT ME ======================== -->
-
-<h2 align="center">🧑‍💻 &nbsp;Sobre Mim</h2>
-
-<br>
-
-> **Estudante de Desenvolvimento de Sistemas no SENAI** com base sólida em Computação Avançada e experiência prática em **sistemas backend**, **automação** e **arquitetura embarcada**.
-
-> Construo software **estruturado, escalável e orientado a performance**, combinando entendimento de baixo nível com design de sistemas de alto nível. Minha abordagem valoriza **código limpo**, modularidade, disciplina de testes e **manutenibilidade de longo prazo**.
-
-> Resolvo problemas reais com **pensamento de engenharia** — projetando APIs RESTful, automatizando CI/CD, integrando hardware com software e estruturando sistemas prontos para produção. **Do silício ao container Docker.**
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== O QUE ME DIFERENCIA ======================== -->
-
-<h2 align="center">⚡ &nbsp;O que me diferencia</h2>
-
-<br>
-
-<table align="center" width="100%">
+<table>
   <tr>
-    <td align="center" width="50%">
-      <h3>🔧 Fullstack de verdade</h3>
-      <p>Do PHP puro ao NestJS. Do vanilla JS ao Next.js + TypeScript. Backend, frontend, mobile e desktop — mesma qualidade em todas as camadas.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/nexly/"><img src="./assets/projects/nexly.jpg" alt="Nexly" width="100%"></a>
+      <h3>Nexly</h3>
+      <p>Sistema de gestão para barbearias, com agenda, estoque e ponto de venda integrados.</p>
+      <p><sub>Next.js · NestJS · TypeScript · PostgreSQL</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/nexly/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Nexly">Código</a></p>
     </td>
-    <td align="center" width="50%">
-      <h3>🏗️ Arquitetura como prioridade</h3>
-      <p>MVC, modularização, separação de responsabilidades. Cada classe, módulo e endpoint pensado para escalar desde o primeiro commit.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/zenith/"><img src="./assets/projects/zenith.jpg" alt="Zenith" width="100%"></a>
+      <h3>Zenith</h3>
+      <p>Espaço de produtividade em desenvolvimento para tarefas, metas, rotinas e calendário.</p>
+      <p><sub>Next.js · NestJS · TypeScript · Turborepo</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/zenith/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Zenith">Código</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <h3>🔒 Segurança por design</h3>
-      <p>JWT, Argon2id, prepared statements, CORS, rate limiting. Segurança não é feature — é fundamento em cada projeto.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/nexusauth/"><img src="./assets/projects/nexusauth.jpg" alt="NexusAuth" width="100%"></a>
+      <h3>NexusAuth</h3>
+      <p>Serviço de autenticação e autorização com sessões, tokens JWT e validação via JWKS.</p>
+      <p><sub>NestJS · PostgreSQL · Redis · JWT</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/nexusauth/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/NexusAuth">Código</a></p>
     </td>
-    <td align="center" width="50%">
-      <h3>🔌 Hardware + Software</h3>
-      <p>Arduino, C/C++, sistemas embarcados, IoT. Do silício ao container Docker — domino toda a stack vertical.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/purple-talent/"><img src="./assets/projects/purple-talent.jpg" alt="Purple Talent" width="100%"></a>
+      <h3>Purple Talent</h3>
+      <p>Plataforma acadêmica de recrutamento em cibersegurança com vagas e desafios práticos.</p>
+      <p><sub>Python · Flask · SQLite · JavaScript · QEMU</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/purple-talent/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/CTI-PurpleTalent">Código</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <h3>📦 Multi-plataforma</h3>
-      <p>Web (Next.js), Desktop (Tauri), Mobile (Expo/React Native). Um backend, três plataformas — arquitetura compartilhada com Turborepo.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/isobara/"><img src="./assets/projects/isobara.jpg" alt="Isobara Weather" width="100%"></a>
+      <h3>Isobara Weather</h3>
+      <p>Painel meteorológico e CLI com previsões, qualidade do ar e avisos do INMET.</p>
+      <p><sub>Python · Open-Meteo · JavaScript · PWA · No AI</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/isobara/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/isobara-weather">Código</a></p>
     </td>
-    <td align="center" width="50%">
-      <h3>📊 APIs documentadas e testadas</h3>
-      <p>Swagger/OpenAPI, Jest, Vitest, Playwright. Documentação interativa e testes em todos os níveis. CI/CD automatizado com GitHub Actions.</p>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/keeper/"><img src="./assets/projects/keeper.jpg" alt="KEEPER" width="100%"></a>
+      <h3>KEEPER</h3>
+      <p>Sistema acadêmico de controle de acesso com leitura de placas, QR Code e verificação facial.</p>
+      <p><sub>Python · Flet · SQLite · OpenCV · No AI</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/keeper/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/KEEPER">Código</a></p>
     </td>
   </tr>
 </table>
 
-<br>
+## Outros projetos e trabalhos
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== ATUALMENTE CONSTRUINDO ======================== -->
-
-<h2 align="center">🔨 &nbsp;Atualmente construindo</h2>
-
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ZENITH_v1.0-Em_desenvolvimento-ffd700?style=for-the-badge&logo=rocket&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/ERP_Cloud-Planejamento-505060?style=for-the-badge&logo=cloud&logoColor=a0a0b0&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/TCC_SENAI-Aguardando_tema-505060?style=for-the-badge&logo=education&logoColor=a0a0b0&labelColor=0d0d0d" />
-</p>
-
-<p align="center">
-  Focado em finalizar o <strong>ZENITH v1.0</strong> — produtividade pessoal em 3 plataformas (Web + Desktop + Mobile) com monorepo Turborepo, backend NestJS e motor de database flexível estilo Notion.
-</p>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== TECH STACK ======================== -->
-
-<h2 align="center">🛠️ &nbsp;Tech Stack Completo</h2>
-
-<br>
-
-<details>
-<summary><strong>🎯 &nbsp;Linguagens de Programação</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,php,c,cpp,cs,bash,html,css&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <sub>Python · JavaScript · TypeScript · Java · PHP · C · C++ · C# · Bash · HTML5 · CSS3</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>⚛️ &nbsp;Frameworks, Runtimes & Plataformas</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nestjs,nodejs,express,tauri,php&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <sub>Next.js 14+ (App Router) · React 18 · NestJS · Node.js · Express · Tauri 2 · PHP 8.2</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>🗄️ &nbsp;Banco de Dados, Cache & ORM</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,redis,sqlite,prisma&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/MariaDB-0d0d0d?style=flat-square&logo=mariadb&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/PDO-0d0d0d?style=flat-square&logo=php&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/InnoDB-0d0d0d?style=flat-square&logo=mysql&logoColor=00f5ff&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>PostgreSQL · MySQL 8.0 · MariaDB 10.6+ · Redis · SQLite · Prisma ORM · PDO</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>🛡️ &nbsp;Segurança & Autenticação</strong></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/JWT-0d0d0d?style=flat-square&logo=jsonwebtokens&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Argon2id-0d0d0d?style=flat-square&logo=letsencrypt&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Rate_Limiting-0d0d0d?style=flat-square&logo=shield&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/CORS-0d0d0d?style=flat-square&logo=shield&logoColor=00ff88&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/RBAC-0d0d0d?style=flat-square&logo=auth0&logoColor=ffd700&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>JWT (HS256) · Argon2id Password Hashing · Rate Limiting · CORS Controlado · RBAC · Tenant Isolation</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>🎨 &nbsp;Frontend & UI</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind,react,figma&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/shadcn%2Fui-0d0d0d?style=flat-square&logo=shadcnui&logoColor=ffffff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Framer_Motion-0d0d0d?style=flat-square&logo=framer&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Chart.js-0d0d0d?style=flat-square&logo=chartdotjs&logoColor=ff2d78&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Recharts-0d0d0d?style=flat-square&logo=recharts&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/TanStack_Table-0d0d0d?style=flat-square&logo=reacttable&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Leaflet.js-0d0d0d?style=flat-square&logo=leaflet&logoColor=00ff88&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Cropper.js-0d0d0d?style=flat-square&logo=crop&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Font_Awesome-0d0d0d?style=flat-square&logo=fontawesome&logoColor=00f5ff&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>Tailwind CSS · shadcn/ui · Framer Motion · Chart.js 4.x · Recharts · TanStack Table v8 · Leaflet.js · Cropper.js · Font Awesome 6.4</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>🛠️ &nbsp;DevOps, CI/CD & Ferramentas</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux,arch,vscode,figma,vercel&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Turborepo-0d0d0d?style=flat-square&logo=turborepo&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Apache-0d0d0d?style=flat-square&logo=apache&logoColor=ff2d78&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Stripe-0d0d0d?style=flat-square&logo=stripe&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/XAMPP-0d0d0d?style=flat-square&logo=xampp&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/InfinityFree-0d0d0d?style=flat-square&logo=icloud&logoColor=00f5ff&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>Docker · GitHub Actions (CI/CD) · Turborepo · Git · Linux · Arch Linux · VS Code · Figma · Apache 2.4 · Stripe · Vercel · Railway</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>📦 &nbsp;Bibliotecas & Testes</strong></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Hook_Form-0d0d0d?style=flat-square&logo=reacthookform&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Zod-0d0d0d?style=flat-square&logo=zod&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/TanStack_Query-0d0d0d?style=flat-square&logo=reactquery&logoColor=ff2d78&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Zustand-0d0d0d?style=flat-square&logo=zustand&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Swagger-0d0d0d?style=flat-square&logo=swagger&logoColor=00ff88&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Jest-0d0d0d?style=flat-square&logo=jest&logoColor=ff2d78&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Vitest-0d0d0d?style=flat-square&logo=vitest&logoColor=00ff88&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Playwright-0d0d0d?style=flat-square&logo=playwright&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/PHPUnit-0d0d0d?style=flat-square&logo=php&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Discord.py-0d0d0d?style=flat-square&logo=discord&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-0d0d0d?style=flat-square&logo=numpy&logoColor=00f5ff&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>React Hook Form · Zod · TanStack Query · Zustand · Swagger/OpenAPI · Jest · Vitest · Playwright · PHPUnit · Discord.py · NumPy</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>🔌 &nbsp;Embedded & IoT</strong></summary>
-<br>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,linux,raspberrypi&theme=dark" height="50"/>
-</p>
-<p align="center">
-  <sub>Arduino · C/C++ · Linux Embarcado · Raspberry Pi · Sensores · Atuadores · Protocolos de Comunicação</sub>
-</p>
-</details>
-
-<details>
-<summary><strong>📐 &nbsp;Padrões de Arquitetura & Engenharia</strong></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/MVC-0d0d0d?style=flat-square&logo=code&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/REST_API-0d0d0d?style=flat-square&logo=postman&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Microservices-0d0d0d?style=flat-square&logo=docker&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Multi-tenant-0d0d0d?style=flat-square&logo=prisma&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Monorepo-0d0d0d?style=flat-square&logo=turborepo&logoColor=b44fff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/SOLID-0d0d0d?style=flat-square&logo=solid&logoColor=00ff88&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Design_Patterns-0d0d0d?style=flat-square&logo=abstract&logoColor=ffd700&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Clean_Code-0d0d0d?style=flat-square&logo=cleancode&logoColor=00f5ff&labelColor=0d0d0d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/TDD-0d0d0d?style=flat-square&logo=test&logoColor=b44fff&labelColor=0d0d0d" />
-</p>
-<p align="center">
-  <sub>MVC · RESTful APIs · Microservices · Multi-tenant Architecture · Monorepo (Turborepo) · SOLID · Design Patterns · Clean Code · TDD · CI/CD</sub>
-</p>
-</details>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== GITHUB STATS ======================== -->
-
-<h2 align="center">📊 &nbsp;GitHub Analytics</h2>
-
-<br>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Breno-J-Oliveira&show_icons=true&count_private=true&theme=tokyonight&bg_color=0d0d0d&title_color=00f5ff&text_color=a0a0b0&icon_color=b44fff&hide_border=true" />
-  &nbsp;
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Breno-J-Oliveira&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d0d0d&title_color=00f5ff&text_color=a0a0b0&hide_border=true" />
-</p>
-
-<br>
-
-<p align="center">
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=Breno-J-Oliveira&theme=tokyonight&background=0d0d0d&stroke=00f5ff&ring=b44fff&fire=ffd700&currStreakLabel=00f5ff&sideLabels=a0a0b0&dates=505060&hide_border=true" />
-</p>
-
-<br>
-
-<h2 align="center">⏱️ &nbsp;WakaTime Stats</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/WakaTime-Real_Time_Stats-00f5ff?style=for-the-badge&logo=wakatime&logoColor=00f5ff&labelColor=0d0d0d" />
-</p>
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-70%20hrs%2025%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.03%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                301 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-🌆 Daytime                516 commits         ███████░░░░░░░░░░░░░░░░░░   26.23 % 
-🌃 Evening                956 commits         ████████████░░░░░░░░░░░░░   48.60 % 
-🌙 Night                  194 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   286 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.54 % 
-Tuesday                  481 commits         ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
-Wednesday                201 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-Thursday                 337 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-Friday                   276 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
-Saturday                 215 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.93 % 
-Sunday                   171 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Sao_Paulo
-
-💬 Programming Languages: 
-Markdown                 21 mins             ███████████████░░░░░░░░░░   58.43 % 
-JavaScript               9 mins              ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
-HTML                     5 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Image (svg)              1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
-
-🔥 Editors: 
-Codex Vscode             32 mins             █████████████████████░░░░   85.41 % 
-VS Code                  5 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-
-💻 Operating System: 
-Windows                  37 mins             █████████████████████████   100.00 % 
-```
-
-
-<!--END_SECTION:waka-->
-
-<br>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/wakatime?username=BrenoJOliveira&theme=tokyonight&bg_color=0d0d0d&title_color=00f5ff&text_color=a0a0b0&icon_color=b44fff&hide_border=true&layout=compact&langs_count=8" />
-  &nbsp;
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/wakatime?username=BrenoJOliveira&theme=tokyonight&bg_color=0d0d0d&title_color=b44fff&text_color=a0a0b0&icon_color=00f5ff&hide_border=true&layout=detailed&range=last_7_days" />
-</p>
-
-<br>
-
-<p align="center">
-  <img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=Breno-J-Oliveira&theme=tokyo-night&bg_color=0d0d0d&color=00f5ff&line=b44fff&point=ffd700&area=true&hide_border=true&border_radius=10" />
-</p>
-
-<br>
-
-<!-- ======================== JET HEATMAP ======================== -->
-
-<p align="center">
-  <img src="dist/github-jet.svg" alt="Jet Heatmap" width="100%" />
-</p>
-
-<br>
-
-<!-- ======================== SNAKE ANIMATION ======================== -->
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Breno-J-Oliveira/Breno-J-Oliveira/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Breno-J-Oliveira/Breno-J-Oliveira/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Breno-J-Oliveira/Breno-J-Oliveira/output/github-snake.svg" width="100%" />
-  </picture>
-</p>
-
-<br>
-
-<p align="center">
-  <img width="85%" src="https://github-profile-trophy.vercel.app/?username=Breno-J-Oliveira&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== PROJETOS EM DESTAQUE ======================== -->
-
-<h2 align="center">⭐ &nbsp;Projetos em Destaque</h2>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/Breno-J-Oliveira/PROJETO-ARQUON">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Breno-J-Oliveira&repo=PROJETO-ARQUON&theme=tokyonight&bg_color=0d0d0d&title_color=00f5ff&text_color=a0a0b0&icon_color=b44fff&hide_border=true&border_radius=10" />
-  </a>
-  <a href="https://github.com/Breno-J-Oliveira/Zenith">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Breno-J-Oliveira&repo=Zenith&theme=tokyonight&bg_color=0d0d0d&title_color=b44fff&text_color=a0a0b0&icon_color=00f5ff&hide_border=true&border_radius=10" />
-  </a>
-</p>
-
-<br>
-
-<!-- ARQON DETALHES -->
-<h3 align="center">
-  <img src="https://img.shields.io/badge/CONCLU%C3%8DDO-00ff88?style=flat-square&labelColor=0d0d0d" />
-  &nbsp;ARQON — THE VAULT
-</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP_8.2-0d0d0d?style=flat-square&logo=php&logoColor=b44fff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/MySQL-0d0d0d?style=flat-square&logo=mysql&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/JWT-0d0d0d?style=flat-square&logo=jsonwebtokens&logoColor=ffd700&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Argon2id-0d0d0d?style=flat-square&logo=letsencrypt&logoColor=00ff88&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/MVC-0d0d0d?style=flat-square&logo=code&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=ffd700&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Chart.js-0d0d0d?style=flat-square&logo=chartdotjs&logoColor=ff2d78&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Leaflet.js-0d0d0d?style=flat-square&logo=leaflet&logoColor=00ff88&labelColor=0d0d0d" />
-</p>
-
-<p align="center">
-  Plataforma full-stack de locação de roupas e artefatos de luxo. MVC em PHP 8.2 puro, 80+ endpoints REST, autenticação JWT com Argon2id, 8 temas dinâmicos, painel admin com métricas Chart.js.
-</p>
-
-<p align="center">
-  ✅ Catálogo com filtros avançados · ✅ Carrinho + Checkout · ✅ Painel Admin completo · ✅ SPA-like navigation
-</p>
-
-<p align="center">
-  <a href="https://github.com/Breno-J-Oliveira/PROJETO-ARQUON" target="_blank">
-    <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-0d0d0d?style=for-the-badge&logo=github&logoColor=ffd700&labelColor=0d0d0d" height="40" />
-  </a>
-</p>
-
-<br>
-
-<!-- ZENITH DETALHES -->
-<h3 align="center">
-  <img src="https://img.shields.io/badge/EM_DESENVOLVIMENTO-ffd700?style=flat-square&labelColor=0d0d0d" />
-  &nbsp;ZENITH — Organização Pessoal
-</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js_14+-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&logo=nestjs&logoColor=b44fff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Prisma-0d0d0d?style=flat-square&logo=prisma&logoColor=ffd700&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Turborepo-0d0d0d?style=flat-square&logo=turborepo&logoColor=b44fff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Tauri_2-0d0d0d?style=flat-square&logo=tauri&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Expo-0d0d0d?style=flat-square&logo=expo&logoColor=ffffff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=00f5ff&labelColor=0d0d0d" />
-  <img src="https://img.shields.io/badge/Redis-0d0d0d?style=flat-square&logo=redis&logoColor=ff2d78&labelColor=0d0d0d" />
-</p>
-
-<p align="center">
-  Produtividade pessoal em 3 plataformas (Web + Desktop + Mobile) com backend único em NestJS. Monorepo com Turborepo. Motor de database flexível estilo Notion com propriedades tipadas e múltiplas views.
-</p>
-
-<p align="center">
-  ✅ Dashboard com KPIs · ✅ Timeline do dia · ✅ CRUD de Metas/Tarefas/Rotinas · ✅ Calendário FullCalendar drag-and-drop · ✅ Database flexível · ✅ Command Palette (Ctrl+Shift+P) · ✅ Busca Global (Ctrl+K)
-</p>
-
-<p align="center">
-  <a href="https://github.com/Breno-J-Oliveira/Zenith" target="_blank">
-    <img src="https://img.shields.io/badge/VER_REPOSIT%C3%93RIO-0d0d0d?style=for-the-badge&logo=github&logoColor=ffd700&labelColor=0d0d0d" height="40" />
-  </a>
-</p>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
-
-<br>
-
-<!-- ======================== ROADMAP ======================== -->
-
-<h2 align="center">🚀 &nbsp;Roadmap de Projetos</h2>
-
-<br>
-
-<table align="center" width="100%">
+<table>
   <tr>
-    <td align="center" width="50%" style="background-color:#0d0d0d; padding:20px">
-      <h3>🏢 ERP Cloud — SaaS Multiempresa</h3>
-      <p>ERP completo multi-tenant com 15+ módulos de gestão empresarial, Stripe billing, RBAC e isolamento de dados via Prisma middleware.</p>
-      <img src="https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=00f5ff&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&logo=nestjs&logoColor=b44fff&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=00f5ff&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/Stripe-0d0d0d?style=flat-square&logo=stripe&logoColor=00f5ff&labelColor=0d0d0d" />
-      <br><br>
-      <img src="https://img.shields.io/badge/Status-PLANEJANDO-505060?style=flat-square&labelColor=0d0d0d" />
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/arqon/"><img src="./assets/projects/arqon.jpg" alt="ARQON" width="100%"></a>
+      <h3>ARQON</h3>
+      <p>Plataforma acadêmica de locação com catálogo, autenticação e painel administrativo.</p>
+      <p><sub>PHP · MySQL · JavaScript · MVC</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/arqon/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/PROJETO-ARQUON">Código</a></p>
     </td>
-    <td align="center" width="50%" style="background-color:#0d0d0d; padding:20px">
-      <h3>🎓 TCC SENAI — Aplicação Fullstack</h3>
-      <p>Trabalho de Conclusão de Curso com documentação técnica completa, diagramas, Swagger, testes Jest + Playwright e CI/CD.</p>
-      <img src="https://img.shields.io/badge/Next.js-0d0d0d?style=flat-square&logo=nextdotjs&logoColor=00f5ff&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/Node.js-0d0d0d?style=flat-square&logo=nodedotjs&logoColor=00ff88&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/Prisma-0d0d0d?style=flat-square&logo=prisma&logoColor=ffd700&labelColor=0d0d0d" />
-      <img src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=00f5ff&labelColor=0d0d0d" />
-      <br><br>
-      <img src="https://img.shields.io/badge/Status-AGUARDANDO_TEMA-505060?style=flat-square&labelColor=0d0d0d" />
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/apice/"><img src="./assets/projects/apice.jpg" alt="Ápice" width="100%"></a>
+      <h3>Ápice</h3>
+      <p>Planejador de estudos com objetivos e organização semanal para ENEM e tecnologia.</p>
+      <p><sub>Planejamento · Interface web</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/apice/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/apice">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/coding-agent-harness/"><img src="./assets/projects/coding-agent-harness.jpg" alt="Coding Agent Harness" width="100%"></a>
+      <h3>Coding Agent Harness</h3>
+      <p>Fluxo para orientar Codex e Claude Code com perfis, skills, fila e critérios de aceite.</p>
+      <p><sub>Python · Codex · Claude Code</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/coding-agent-harness/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/coding_agent_harness">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/senai-bank/"><img src="./assets/projects/senai-bank.jpg" alt="SENAI Bank" width="100%"></a>
+      <h3>SENAI Bank</h3>
+      <p>Aplicativo educacional de finanças com painel, lançamentos e extrato local. A imagem é ilustrativa.</p>
+      <p><sub>React Native · Expo · SQLite</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/senai-bank/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/bank-senai">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/plano-testes-software/"><img src="./assets/projects/plano-testes-software.jpg" alt="Plano de Testes de Software &amp; GOT" width="100%"></a>
+      <h3>Plano de Testes de Software &amp; GOT</h3>
+      <p>Plano e matriz GOT para testar regras de desconto, frete e validação de um checkout.</p>
+      <p><sub>JavaScript · Node.js · Testes de caixa preta · No AI</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/plano-testes-software/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/Plano-de-Testes-de-Software-GOT">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/sistemx/"><img src="./assets/projects/sistemx.jpg" alt="SistemX" width="100%"></a>
+      <h3>SistemX</h3>
+      <p>Painel de inventário com API de produtos, persistência e indicadores de estoque.</p>
+      <p><sub>Node.js · Express · SQLite</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/sistemx/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/SISTEMA-DE-PRODUTOS">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/studentid/"><img src="./assets/projects/studentid.jpg" alt="StudentID" width="100%"></a>
+      <h3>StudentID</h3>
+      <p>Protótipo mobile de identificação estudantil com prévia do nome e curso em tempo real.</p>
+      <p><sub>React Native · Expo · JavaScript · No AI</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/studentid/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/StudentID">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://breno-oliveira.vercel.app/projetos/saeb/"><img src="./assets/projects/saeb.jpg" alt="EscolaConecta · SAEB" width="100%"></a>
+      <h3>EscolaConecta · SAEB</h3>
+      <p>Sistema escolar para cadastrar alunos, responsáveis e agendar reuniões.</p>
+      <p><sub>PHP · MySQL · HTML · CSS · No AI</sub></p>
+      <p><a href="https://breno-oliveira.vercel.app/projetos/saeb/">Estudo de caso</a> · <a href="https://github.com/Breno-J-Oliveira/SAEB">Código</a></p>
     </td>
   </tr>
 </table>
 
-<br>
+## Índice de projetos e estudos
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
+<details>
+<summary>Ver os demais projetos e exercícios</summary>
 
-<br>
+### Projetos
 
-<!-- ======================== FILOSOFIA ======================== -->
+- [Algoritmos em Python](https://breno-oliveira.vercel.app/projetos/estudos-python/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-python)
+- [Portfólio Galáxia](https://breno-oliveira.vercel.app/projetos/cosmos/) · [Código](https://github.com/Breno-J-Oliveira/Portfolio-Galaxia)
+- [Bank24Horas](https://breno-oliveira.vercel.app/projetos/bank24horas/) · [Código](https://github.com/Breno-J-Oliveira/Bank24Horas)
+- [CAPITAL](https://breno-oliveira.vercel.app/projetos/capital/) · [Código](https://github.com/Breno-J-Oliveira/CAPITAL)
+- [NexusTech](https://breno-oliveira.vercel.app/projetos/nexustech/) · [Código](https://github.com/Breno-J-Oliveira/NexusTech)
+- [Arduino](https://breno-oliveira.vercel.app/projetos/arduino/) · [Código](https://github.com/Breno-J-Oliveira/_projetos-arduino)
+- [Orbitek](https://breno-oliveira.vercel.app/projetos/orbitek/) · [Código](https://github.com/Breno-J-Oliveira/Uniao_Quimica-Orbitek)
+- [SENAI PCD](https://breno-oliveira.vercel.app/projetos/senai-pcd/) · [Código](https://github.com/Breno-J-Oliveira/Sitesenaipcd)
+- [Itaú](https://breno-oliveira.vercel.app/projetos/itau/) · [Código](https://github.com/Breno-J-Oliveira/Projeto_ItaU)
 
-<h2 align="center">🧠 &nbsp;Filosofia de Engenharia</h2>
+### Cursos e exercícios
 
-<br>
+- [Max Titanium](https://breno-oliveira.vercel.app/projetos/max-titanium/) · [Código](https://github.com/Breno-J-Oliveira/SiteMaxtitanium)
+- [SAPIENS](https://breno-oliveira.vercel.app/projetos/sapiens/) · [Código](https://github.com/Breno-J-Oliveira/Projeto-SAPIENS)
+- [Java](https://breno-oliveira.vercel.app/projetos/estudos-java/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-java)
+- [Lógica de programação](https://breno-oliveira.vercel.app/projetos/estudos-logica/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-logica)
+- [Node.js](https://breno-oliveira.vercel.app/projetos/estudos-nodejs/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-nodejs)
+- [PHP](https://breno-oliveira.vercel.app/projetos/estudos-php/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-php)
+- [HTML e CSS](https://breno-oliveira.vercel.app/projetos/html-css/) · [Código](https://github.com/Breno-J-Oliveira/_projetos-html-css)
+- [FizzBuzz](https://breno-oliveira.vercel.app/projetos/python-fizzbuzz/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-python)
+- [Lista dinâmica](https://breno-oliveira.vercel.app/projetos/estudos-javascript/) · [Código](https://github.com/Breno-J-Oliveira/_estudos-javascript)
+
+</details>
+
+## Tecnologias e ferramentas
+
+**Foco atual** · TypeScript · Node.js · NestJS · React · Next.js · PostgreSQL
+
+<details>
+<summary>Ver tecnologias utilizadas e estudadas</summary>
+
+- **Linguagens** · TypeScript · JavaScript · Python · PHP · SQL · Bash · PowerShell · Java · C · C++ · C# · Portugol · Rust
+- **Frameworks e plataformas** · Node.js · NestJS · Express · React · Next.js · Tauri · Expo · Flet · Stripe · Open-Meteo · Flask
+- **Bancos e ORM** · PostgreSQL · MySQL · MariaDB · SQLite · Redis · IndexedDB · Prisma · Dexie.js · PDO · InnoDB · phpMyAdmin
+- **Segurança** · JWT RS256 · JWT · RS256 · JWKS · OAuth · Passport.js · Argon2id · bcrypt · RBAC · RLS · CORS · Rate limiting · LGPD · GDPR
+- **Frontend e UI** · PDF · HTML · CSS · Canvas 2D · UI · HTML5 · CSS3 · Tailwind CSS · Bootstrap · shadcn/ui · Zustand · React Hook Form · TanStack Query · TanStack Table · DOM · PWA · Figma · UI/UX · Motion Design · Framer Motion · Canvas API · Font Awesome · Jinja2 · Remotion
+- **DevOps e ferramentas** · Git · GitHub · Docker · GitHub Actions · CI/CD · Turborepo · Prometheus · Apache · XAMPP · Vercel · InfinityFree · Railway · GitHub Pages · DevSecOps · VS Code · Postman · Linux · Arch Linux · Microsoft Office · Excel · Vite · ESLint · Swagger · OpenAPI · QEMU · Ubuntu · Gunicorn · WSGI · PythonAnywhere
+- **Bibliotecas e testes** · Jest · Vitest · Supertest · Playwright · PHPUnit · Nodemailer · Zod · Axios · Fetch API · Chart.js · Recharts · Matplotlib · Leaflet · Cropper.js · particles.js · Discord.py · NumPy · Werkzeug · unittest
+- **Embedded e IoT** · Arduino · Raspberry Pi
+- **Arquitetura** · API REST · Algoritmos · Estruturas de dados · MVC · POO · SOLID · Design Patterns · Clean Code · Monorepo · Multi-tenancy · Microsserviços · APIs REST · JSON · CSV · TDD · Scrum · Design Thinking
+- **Inteligência artificial** · Gemini · ChatGPT · OpenAI Codex · Claude · NotebookLM · OpenCV · Tesseract OCR
+
+</details>
+
+## Atividade no GitHub
 
 <p align="center">
-  <em>
-    "Engenharia de software é a arte de equilibrar complexidade com clareza.<br>
-    Cada sistema que construo é uma ponte entre o que o usuário precisa e o que a tecnologia pode oferecer —<br>
-    sem atalhos, sem dívida técnica, sem código descartável."
-  </em>
+  <img src="./dist/github-jet.svg" alt="Calendário de contribuições públicas no GitHub" width="100%">
 </p>
 
+## Tempo de programação · WakaTime
+
 <p align="center">
-  <sub>— Breno J. Oliveira</sub>
+  <img src="./assets/profile/wakatime.svg" alt="Tempo de programação e linguagens nos últimos sete dias" width="100%">
 </p>
 
-<br>
+O cartão usa dados dos últimos sete dias e é atualizado pelo GitHub Actions a cada seis horas. A primeira sincronização requer o token OAuth configurado no repositório. Veja a [configuração do WakaTime](./docs/wakatime.md).
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient:00f5ff,b44fff&height=2&section=header" />
+## Contato
 
-<br>
-
-<!-- ======================== FOOTER ======================== -->
+Para conversar sobre oportunidades ou projetos, escreva para [breno.emailsenai@gmail.com](mailto:breno.emailsenai@gmail.com) ou conecte-se no [LinkedIn](https://www.linkedin.com/in/brenojoliveira/). Você também encontra meu trabalho no [portfólio](https://breno-oliveira.vercel.app/) e no [GitHub](https://github.com/Breno-J-Oliveira).
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Breno-J-Oliveira&color=00f5ff&style=flat-square&label=VISITANTES" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient:00f5ff,b44fff&height=120&section=footer&text=Obrigado%20pela%20visita!&fontSize=18&fontAlignY=70&fontColor=a0a0b0&animation=fadeIn" />
+  <a href="https://breno-oliveira.vercel.app/">Conheça o portfólio completo ↗</a>
 </p>

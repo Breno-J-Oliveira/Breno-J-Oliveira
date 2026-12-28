@@ -190,7 +190,7 @@ Do silício ao container Docker
     <!-- OS/Editor badges at bottom -->
     <text x="205" y="520" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" fill="#505060" opacity="0">
       <animate attributeName="opacity" from="0" to="0.5" dur="1s" begin="4s" fill="freeze"/>
-── arch linux · vscode · vim ──
+── windows · linux · vscode ──
     </text>
 
     <!-- ==================== RIGHT PANEL — NEOFETCH ==================== -->
@@ -272,7 +272,7 @@ Do silício ao container Docker
       <text x="430" y="318" font-family="'Courier New', Consolas, monospace" font-size="13">
         <tspan fill="#00f5ff" filter="url(#glow)">os</tspan>
         <tspan fill="#505060">        → </tspan>
-        <tspan fill="#b44fff">Arch Linux / Ubuntu Server</tspan>
+        <tspan fill="#b44fff">Windows / Linux</tspan>
       </text>
     </g>
 
@@ -280,7 +280,7 @@ Do silício ao container Docker
       <text x="430" y="345" font-family="'Courier New', Consolas, monospace" font-size="13">
         <tspan fill="#00f5ff" filter="url(#glow)">editor</tspan>
         <tspan fill="#505060">    → </tspan>
-        <tspan fill="#ffffff">VS Code + vim</tspan>
+        <tspan fill="#ffffff">VS Code</tspan>
       </text>
     </g>
 
@@ -288,7 +288,7 @@ Do silício ao container Docker
       <text x="430" y="372" font-family="'Courier New', Consolas, monospace" font-size="13">
         <tspan fill="#00f5ff" filter="url(#glow)">location</tspan>
         <tspan fill="#505060">  → </tspan>
-        <tspan fill="#ffd700">São Paulo, Brasil 🇧🇷</tspan>
+        <tspan fill="#ffd700">Santo André, SP · Brasil</tspan>
       </text>
     </g>
 
@@ -327,13 +327,13 @@ Do silício ao container Docker
       ─────────────────── projects ───────────────────
     </text>
 
-    <!-- ARQON badge -->
+    <!-- NEXLY badge -->
     <rect x="430" y="512" width="340" height="28" rx="4" fill="rgba(0,255,136,0.08)" stroke="#00ff88" stroke-width="0.5" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="4.2s" fill="freeze"/>
     </rect>
     <text x="440" y="531" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#00ff88" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="4.2s" fill="freeze"/>
-      ✓ ARQON — The Vault [CONCLUÍDO]
+      ✓ NEXLY — TCC [CONCLUÍDO]
     </text>
 
     <!-- ZENITH badge -->

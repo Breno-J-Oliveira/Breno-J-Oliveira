@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img">
+  <title>WakaTime: sincronização pendente</title>
+  <rect width="960" height="200" rx="18" fill="#090e18"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="38" y="53" fill="#4de1ee" font-size="16" letter-spacing="2">WAKATIME · 7 DIAS</text>
+  <text x="38" y="103" fill="#f1f5f9" font-size="30" font-weight="700">Sincronização pendente</text>
+  <text x="38" y="145" fill="#a8b7cc" font-size="17">Os dados aparecem após a primeira execução do workflow.</text>
+  </g></svg>
