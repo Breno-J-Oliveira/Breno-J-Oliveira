@@ -13,8 +13,10 @@ export function duration(seconds) {
 }
 
 export function renderStats(data, date = new Date()) {
-  if (!data || !Number.isFinite(data.total_seconds) || data.total_seconds < 0 ||
-      !Number.isFinite(data.daily_average) || data.daily_average < 0 ||
+  const total = data?.total_seconds_including_other_language ?? data?.total_seconds;
+  const average = data?.daily_average_including_other_language ?? data?.daily_average;
+  if (!data || !Number.isFinite(total) || total < 0 ||
+      !Number.isFinite(average) || average < 0 ||
       data.is_up_to_date === false || !Array.isArray(data.languages)) {
     throw new Error("Os dados do WakaTime ainda não estão disponíveis.");
   }
@@ -40,9 +42,9 @@ export function renderStats(data, date = new Date()) {
   <g font-family="Segoe UI,Arial,sans-serif">
   <text x="36" y="49" fill="#4de1ee" font-size="15" letter-spacing="2">WAKATIME · 7 DIAS</text>
   <text x="36" y="117" fill="#a8b7cc" font-size="16">Tempo registrado</text>
-  <text x="33" y="167" fill="#f1f5f9" font-size="42" font-weight="700">${duration(data.total_seconds)}</text>
+  <text x="33" y="167" fill="#f1f5f9" font-size="42" font-weight="700">${duration(total)}</text>
   <text x="36" y="219" fill="#a8b7cc" font-size="16">Média diária</text>
-  <text x="35" y="255" fill="#f1f5f9" font-size="26" font-weight="600">${duration(data.daily_average)}</text>
+  <text x="35" y="255" fill="#f1f5f9" font-size="26" font-weight="600">${duration(average)}</text>
   <text x="405" y="49" fill="#aa84ff" font-size="15" letter-spacing="2">LINGUAGENS</text>
   ${rows || '<text x="405" y="109" fill="#a8b7cc" font-size="16">Sem registros no período</text>'}
   <text x="36" y="345" fill="#8292aa" font-size="12">Sincronizado em ${stamp} · UTC</text>

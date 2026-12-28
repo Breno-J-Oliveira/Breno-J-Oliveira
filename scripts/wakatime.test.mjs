@@ -17,6 +17,14 @@ test("rejeita dados incompletos e mantém estado pendente sem números", () => {
   assert.throws(() => renderStats({ total_seconds: 10, languages: [], is_up_to_date: false }));
   assert.match(renderPending(), /Sincronização pendente/);
 });
+
+test("inclui a categoria Other no total e na média", () => {
+  const svg = renderStats({ total_seconds: 0, daily_average: 0,
+    total_seconds_including_other_language: 22100, daily_average_including_other_language: 3157,
+    languages: [{ name: "Other", total_seconds: 22100 }] });
+  assert.match(svg, /Tempo registrado<\/text>[\s\S]*?6h 08m/);
+  assert.match(svg, /Média diária<\/text>[\s\S]*?0h 52m/);
+});
 test("não envia requisição sem token e trata falhas sem expor credenciais", async () => {
   await assert.rejects(fetchStats("", () => { throw Error("não deveria chamar"); }), /WAKATIME_OAUTH_TOKEN/);
   await assert.rejects(fetchStats("segredo", async () => ({ status: 401, ok: false })), (e) =>
