@@ -60,12 +60,50 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 
 ## 02 · O que me *diferencia*
 
-- **APIs e integrações:** desenvolvo APIs REST e implemento regras de negócio para conectar serviços e organizar fluxos.
-- **Do back-end à interface:** conecto aplicações em React e Next.js a serviços de back-end para criar funcionalidades completas.
-- **Segurança aplicada:** trabalho com autenticação, autorização e controle de acesso usando JWT, JWKS, OAuth, RBAC e RLS.
-- **Dados bem estruturados:** modelo e persisto dados com PostgreSQL, MySQL, SQLite, Redis e Prisma.
-- **Qualidade na entrega:** escrevo testes com Jest, Vitest, Playwright e unittest e documento APIs e decisões técnicas.
-- **Organização e colaboração:** na Axtron.IO, coordeno pessoas e demandas; nos projetos acadêmicos, colaboro para tirar as soluções do papel.
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>APIs e regras de negócio</h3>
+      <p>Desenvolvo APIs REST com TypeScript e NestJS e transformo requisitos em fluxos funcionais.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Back-end e Full Stack</h3>
+      <p>Integro interfaces em React e Next.js aos serviços de back-end, do recurso à experiência completa.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Dados multiempresa</h3>
+      <p>No Nexly, trabalhei com PostgreSQL, Prisma e RLS para separar os dados de cada negócio.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>Segurança de aplicações</h3>
+      <p>No NexusAuth, implementei fluxos com JWT RS256, JWKS, OAuth, RBAC e autenticação em duas etapas.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Testes e qualidade</h3>
+      <p>Uso Jest, Vitest, Playwright e unittest para verificar comportamentos e integrações.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Integração de serviços</h3>
+      <p>Conecto APIs e serviços considerando regras de negócio, dados e necessidades do produto.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>Liderança</h3>
+      <p>Na Axtron.IO, coordeno uma equipe remota de cinco pessoas e acompanho as entregas.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Organização</h3>
+      <p>Estruturei um fluxo que dobrou o volume mensal de materiais entregues e reduziu o retrabalho em cerca de 50%.</p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Trabalho em equipe</h3>
+      <p>No TCC do Nexly e em projetos acadêmicos, colaborei no planejamento e desenvolvimento de sistemas.</p>
+    </td>
+  </tr>
+</table>
 ## 03 · Tech Stack *completo*
 
 <details open>
