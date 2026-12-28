@@ -68,8 +68,6 @@ Na **Axtron.IO**, sou Gerente de Operações e coordeno uma equipe remota de cin
 - **Organização e colaboração:** na Axtron.IO, coordeno pessoas e demandas; nos projetos acadêmicos, colaboro para tirar as soluções do papel.
 ## 03 · Tech Stack *completo*
 
-<sub>Uma seleção organizada das linguagens, tecnologias e ferramentas que já estudei ou usei em projetos. Minha familiaridade varia entre os itens; os destaques acima mostram onde concentro meus estudos e minha prática hoje.</sub>
-
 <details open>
 <summary><b>Linguagens de programação</b> <sub>· 13</sub></summary>
 
