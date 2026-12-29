@@ -23,9 +23,9 @@
   <g font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
   <text x="40" y="52" fill="#7DB8D8" font-size="15" letter-spacing="2" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace">WAKATIME · 7 DIAS</text>
   <text x="40" y="126" fill="#C3B6E6" font-size="17">Tempo registrado</text>
-  <text x="38" y="190" fill="#F4F2FA" font-size="58" font-weight="800">5h 20m</text>
+  <text x="38" y="190" fill="#F4F2FA" font-size="58" font-weight="800">3h 34m</text>
   <text x="40" y="244" fill="#C3B6E6" font-size="17">Média diária</text>
-  <text x="39" y="288" fill="#F4F2FA" font-size="36" font-weight="700">1h 20m</text>
+  <text x="39" y="288" fill="#F4F2FA" font-size="36" font-weight="700">1h 11m</text>
   <rect x="440" y="40" width="1" height="290" fill="#4B2E83" fill-opacity=".8"/>
   <text x="480" y="52" fill="#B79CFF" font-size="15" letter-spacing="2" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace">LINGUAGENS</text>
   <clipPath id="bar"><rect x="480" y="78" width="680" height="14" rx="7"/></clipPath>
@@ -34,7 +34,7 @@
   <text x="504" y="138" fill="#F4F2FA" font-size="17" font-weight="600">Other</text>
   <rect x="680" y="127" width="300" height="6" rx="3" fill="#3A1E67" fill-opacity=".6"/>
   <rect x="680" y="127" width="300" height="6" rx="3" fill="#8FA8F0"/>
-  <text x="1080" y="138" text-anchor="end" fill="#F4F2FA" font-size="16">5h 20m</text>
+  <text x="1080" y="138" text-anchor="end" fill="#F4F2FA" font-size="16">3h 34m</text>
   <text x="1160" y="138" text-anchor="end" fill="#C3B6E6" font-size="16">100,0%</text>
   <text x="40" y="372" fill="#C3B6E6" font-size="14">Sincronizado em 2026-12-29 · UTC</text>
   <text x="1160" y="372" text-anchor="end" fill="#C3B6E6" font-size="14">O WakaTime identificou apenas a categoria Other neste período.</text>
