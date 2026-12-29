@@ -14,7 +14,7 @@ const USER = process.env.GITHUB_USER || "Breno-J-Oliveira";
 const OUT_ACTIVITY = "assets/profile/github-activity.svg";
 const OUT_LANGS = "assets/profile/github-languages.svg";
 const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-const LEVELS = ["#2B1654", "#4B2D8F", "#7B3FB5", "#B6379F", "#E65A98"];
+const LEVELS = ["#2A0B47", "#5B3A9E", "#8A52C4", "#BE47A0", "#F26AA8"];
 const LANG_COLORS = [C.blueSoft, C.lilac, C.pinkSoft, C.vanitySoft, "#8B6CF0", "#E0489C", C.dim];
 
 const fmt = (n) => new Intl.NumberFormat("pt-BR").format(n);
@@ -136,13 +136,13 @@ const frame = (W, H, title, desc, extraDefs = "") => `<svg xmlns="http://www.w3.
   <linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient>
   <radialGradient id="gl"><stop stop-color="${C.blue}" stop-opacity=".5"/><stop offset="1" stop-color="${C.blue}" stop-opacity="0"/></radialGradient>
   <radialGradient id="gp"><stop stop-color="${C.cerise}" stop-opacity=".32"/><stop offset="1" stop-color="${C.cerise}" stop-opacity="0"/></radialGradient>
-  <clipPath id="cl"><rect width="${W}" height="${H}" rx="24"/></clipPath>
+  <clipPath id="cl"><rect width="${W}" height="${H}" rx="20"/></clipPath>
   <style>
     .dr{animation:dr 18s ease-in-out infinite alternate}
     .dp{animation:dp 22s ease-in-out infinite alternate}
     @keyframes dr{to{transform:translateX(420px)}}
     @keyframes dp{to{transform:translateX(-380px)}}
-    @keyframes fd{from{opacity:0}to{opacity:1}}
+    @keyframes fd{from{opacity:.55}to{opacity:1}}
     .c{animation:fd .7s ease-out both}
     ${extraDefs}
     ${reducedMotion}
@@ -151,9 +151,9 @@ const frame = (W, H, title, desc, extraDefs = "") => `<svg xmlns="http://www.w3.
 <g clip-path="url(#cl)">
   <rect width="${W}" height="${H}" fill="${C.space}"/>
   </g>
-<rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="23.25" fill="none" stroke="${C.christalle}" stroke-width="1.5"/>`;
+<rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="20" fill="none" stroke="${C.christalle}" stroke-width="1.5"/>`;
 
-export function renderActivity(data, date = new Date()) {
+export function renderActivity(data, date = new Date(), narrow = false) {
   const { days, total, publicRepos, extra } = data;
   if (!days?.length || !Number.isFinite(total)) throw new Error("Dados de contribuições indisponíveis.");
   const m = computeMetrics(days, date);
@@ -218,6 +218,31 @@ export function renderActivity(data, date = new Date()) {
     extraLine = parts.join("  ·  ");
   }
   const H = gridEnd + 56;
+  if (narrow) {
+    // Celular: métricas em duas colunas e calendário das últimas 26 semanas.
+    const NW = 600, last = day(sorted.at(-1).date);
+    const start = last - new Date(last).getUTCDay() * 86400000 - 25 * 7 * 86400000;
+    const boxes = tiles.map((t, i) => {
+      const w = i === 4 ? 552 : 270, x = 24 + (i % 2) * 282, y = 70 + Math.floor(i / 2) * 118;
+      return `<rect x="${x}" y="${y}" width="${w}" height="106" rx="14" fill="none" stroke="${C.christalle}" stroke-width="1.25"/>
+<text x="${x + 18}" y="${y + 44}" font-family="${SANS}" font-size="36" font-weight="800" fill="${C.text}">${esc(t.v)}</text>
+<text x="${x + 18}" y="${y + 70}" font-family="${SANS}" font-size="19" font-weight="600" fill="${C.text}">${esc(t.l)}</text>
+<text x="${x + 18}" y="${y + 93}" font-family="${SANS}" font-size="17" fill="${C.muted}">${esc(t.s)}</text>`;
+    }).join("");
+    const top = 468;
+    const small = sorted.filter((d) => day(d.date) >= start).map((d) => {
+      const col = Math.floor((day(d.date) - start) / (7 * 86400000));
+      return `<rect x="${25 + col * 21.3}" y="${top + new Date(day(d.date)).getUTCDay() * 21.3}" width="17" height="17" rx="4" fill="${LEVELS[level(d.count)]}"><title>${d.count} contribuições em ${d.date}</title></rect>`;
+    }).join("");
+    return `${frame(NW, 668, "GitHub: atividade pública", `${fmt(total)} contribuições públicas nos últimos 12 meses.`)}
+<text x="24" y="44" font-family="${MONO}" font-size="19" letter-spacing="2" fill="${C.vanitySoft}">GITHUB · ATIVIDADE</text>
+${boxes}
+<text x="24" y="${top - 16}" font-family="${SANS}" font-size="18" fill="${C.muted}">Últimas 26 semanas</text>
+${small}
+<text x="24" y="644" font-family="${SANS}" font-size="17" fill="${C.muted}">Atualizado em ${stamp} (UTC)</text>
+</svg>
+`;
+  }
   return `${frame(W, H, "GitHub: atividade pública", `${fmt(total)} contribuições públicas nos últimos 12 meses, ${fmt(m.recent)} nos últimos 30 dias, ${fmt(m.active)} dias com atividade e ${fmt(publicRepos)} repositórios públicos. ${extraLine}`)}
 <text x="${padX}" y="46" font-family="${MONO}" font-size="15" letter-spacing="2" fill="${C.vanitySoft}">GITHUB · ATIVIDADE PÚBLICA</text>
 <text x="${W - padX}" y="46" text-anchor="end" font-family="${SANS}" font-size="14" fill="${C.muted}">${esc(USER)} · atualizado em ${stamp} (UTC)</text>
@@ -230,7 +255,7 @@ ${extraLine ? `<text x="${padX}" y="${gridEnd + 22}" font-family="${SANS}" font-
 `;
 }
 
-export function renderLanguages(data, date = new Date()) {
+export function renderLanguages(data, date = new Date(), narrow = false) {
   const lang = data.languages;
   if (!lang) throw new Error("Dados de linguagens indisponíveis.");
   const items = [...lang.items].filter((i) => i.value > 0).sort((a, b) => b.value - a.value);
@@ -265,11 +290,32 @@ export function renderLanguages(data, date = new Date()) {
 <text x="${cx + 24}" y="${cy + 22}" font-family="${SANS}" font-size="15" fill="${C.muted}">${pct}%${sub ? " · " + sub : ""}</text>`;
     });
   }
-  const rowsCount = Math.ceil(Math.max(rows.length, 1) / 4);
-  const H = 140 + rowsCount * 54 + 20 + 24;
   const note = byBytes
     ? `Repositórios próprios, sem forks (${fmt(lang.repoCount)}). Proporção calculada pelo volume de código detectado pelo GitHub.`
     : `Repositórios próprios, sem forks (${fmt(lang.repoCount)}). ${fmt(lang.undetected)} sem linguagem detectada. Proporção calculada por número de repositórios.`;
+  if (narrow) {
+    let x = 24;
+    const seg = rows.map((r, i) => {
+      const w = Math.max(3, (r.value / (sum || 1)) * 552);
+      const out = `<rect x="${x.toFixed(1)}" y="66" width="${(w - 2).toFixed(1)}" height="18" fill="${LANG_COLORS[i % LANG_COLORS.length]}"/>`;
+      x += w;
+      return out;
+    }).join("");
+    const list = rows.map((r, i) => {
+      const cx = 24 + (i % 2) * 282, cy = 126 + Math.floor(i / 2) * 44;
+      return `<circle cx="${cx + 8}" cy="${cy - 7}" r="7" fill="${LANG_COLORS[i % LANG_COLORS.length]}"/>
+<text x="${cx + 26}" y="${cy}" font-family="${SANS}" font-size="21" font-weight="700" fill="${C.text}">${esc(r.name)} <tspan font-weight="400" fill="${C.muted}">${((r.value / sum) * 100).toFixed(1).replace(".", ",")}%</tspan></text>`;
+    }).join("");
+    const h = 126 + Math.ceil(rows.length / 2) * 44 + 40;
+    return `${frame(600, h, "GitHub: linguagens", note)}
+<text x="24" y="44" font-family="${MONO}" font-size="19" letter-spacing="2" fill="${C.lilac}">LINGUAGENS</text>
+${seg}${list}
+<text x="24" y="${h - 24}" font-family="${SANS}" font-size="17" fill="${C.muted}">Repositórios públicos próprios · ${stamp}</text>
+</svg>
+`;
+  }
+  const rowsCount = Math.ceil(Math.max(rows.length, 1) / 4);
+  const H = 140 + rowsCount * 54 + 20 + 24;
   return `${frame(W, H, "GitHub: linguagens", `${rows.map((r) => `${r.name} ${((r.value / (sum || 1)) * 100).toFixed(1)}%`).join(", ")}. ${note}`)}
 <text x="${padX}" y="46" font-family="${MONO}" font-size="15" letter-spacing="2" fill="${C.lilac}">${esc(title)}</text>
 ${body}
@@ -294,6 +340,8 @@ async function main() {
   await mkdir(resolve("assets/profile"), { recursive: true });
   await writeFile(OUT_ACTIVITY, renderActivity(data), "utf8");
   await writeFile(OUT_LANGS, renderLanguages(data), "utf8");
+  await writeFile(OUT_ACTIVITY.replace(".svg", "-narrow.svg"), renderActivity(data, new Date(), true), "utf8");
+  await writeFile(OUT_LANGS.replace(".svg", "-narrow.svg"), renderLanguages(data, new Date(), true), "utf8");
   console.log(`Analytics gerados via ${data.source}: ${data.days.length} dias, ${data.publicRepos} repositórios públicos.`);
 }
 

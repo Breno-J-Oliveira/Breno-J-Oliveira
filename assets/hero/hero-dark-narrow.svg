@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1144.75" viewBox="0 0 600 1144.75" role="img" aria-labelledby="t d">
+<title id="t">Breno J. Oliveira, Desenvolvedor de Software</title>
+<desc id="d">Back-end e Full Stack. Transformo regras de negócio em APIs e aplicações web, conectando interfaces, serviços e dados. TypeScript da interface à API. React · Next.js (Telas e interação com o usuário), Node.js · NestJS (Regras de negócio e integrações), PostgreSQL (Modelagem e persistência). Busco minha primeira oportunidade profissional em desenvolvimento. cargo atual: Gerente de Operações · Axtron.IO. localização: Santo André, SP · Brasil. formação: Técnico em Des. de Sistemas · SENAI. Aberto a oportunidades.</desc>
+<style>.flow{stroke-dasharray:4 8;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.pkt{stroke-dasharray:10 90;animation:pkt 4.5s linear infinite}
+@keyframes pkt{from{stroke-dashoffset:10}to{stroke-dashoffset:-90}}
+.lit{opacity:0;animation:lit 4.5s ease-in-out infinite}
+@keyframes lit{0%,40%,100%{opacity:0}15%{opacity:1}}
+.boot{stroke-dasharray:100;animation:boot 2.2s ease-out both}
+@keyframes boot{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.orbit{animation:orbit 14s linear infinite}
+@keyframes orbit{to{stroke-dashoffset:-100}}
+.glow{animation:glow 9s ease-in-out infinite alternate}
+@keyframes glow{to{opacity:.45}}
+.live{transform-box:fill-box;transform-origin:center;animation:live 3s ease-out infinite}
+@keyframes live{0%{transform:scale(1);opacity:.55}100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card"><rect width="600" height="1144.75" rx="20"/></clipPath>
+<linearGradient id="edge2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="1144.75"><stop stop-color="#5491B3"/><stop offset="1" stop-color="#E65A98"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#38518E"/><stop offset=".5" stop-color="#5491B3"/><stop offset="1" stop-color="#E65A98"/></linearGradient></defs>
+<g clip-path="url(#card)">
+<rect width="600" height="1144.75" fill="#13002A"/>
+<radialGradient id="g1"><stop stop-color="#38518E" stop-opacity="0.3"/><stop offset="1" stop-color="#38518E" stop-opacity="0"/></radialGradient>
+<circle class="glow" cx="520" cy="130" r="260" fill="url(#g1)"/>
+<radialGradient id="g2"><stop stop-color="#E65A98" stop-opacity="0.3"/><stop offset="1" stop-color="#E65A98" stop-opacity="0"/></radialGradient>
+<circle class="glow" cx="40" cy="1144.75" r="280" fill="url(#g2)"/>
+<rect width="600" height="4" fill="url(#edge)"/>
+</g>
+<rect x=".75" y=".75" width="598.5" height="1143.25" rx="20" fill="none" stroke="#3A1E67" stroke-width="1.5"/>
+<text x="32" y="50" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#F4F2FA">breno<tspan fill="#F29AC0">.</tspan></text><rect x="289" y="24" width="279" height="38" rx="19" fill="#1F0340" stroke="#3A1E67"/>
+<rect class="orbit" x="289" y="24" width="279" height="38" rx="19" fill="none" stroke="#F29AC0" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86"/>
+<circle class="live" cx="309" cy="43" r="5" fill="#F29AC0"/><circle cx="309" cy="43" r="5" fill="#F29AC0"/>
+<text x="323" y="49.65" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#F4F2FA" >Aberto a oportunidades</text><rect x="32" y="82" width="536" height="1" fill="#3A1E67"/><path d="M140 43h22l8-10 10 20 8-10h22" fill="none" stroke="#3A1E67" stroke-width="2"/>
+<path class="orbit" d="M140 43h22l8-10 10 20 8-10h22" fill="none" stroke="#F29AC0" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="22 78"/><text x="29" y="160" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" fill="#F4F2FA" letter-spacing="-2">Breno J. Oliveira</text><text x="32" y="208" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="400" fill="#F4F2FA" >Desenvolvedor de Software</text><text x="32" y="250" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="23" font-weight="700" fill="#8FA8F0">Back-end <tspan fill="#F29AC0">&amp;</tspan> Full Stack</text><text x="32" y="294" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#C3B6E6" >Transformo regras de negócio em APIs e</text><text x="32" y="326.55" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#C3B6E6" >aplicações web, conectando interfaces, serviços</text><text x="32" y="359.1" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#C3B6E6" >e dados.</text><text x="32" y="401.65000000000003" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#F4F2FA" >Busco minha primeira oportunidade</text><text x="32" y="434.20000000000005" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#F4F2FA" >profissional em desenvolvimento.</text>
+<text x="32" y="490.75000000000006" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#C3B6E6" >TypeScript · da interface à API</text><rect x="32" y="506.75000000000006" width="536" height="112" rx="14" fill="#1F0340" stroke="#3A1E67"/>
+<rect class="lit" style="animation-delay:0s" x="32" y="506.75000000000006" width="536" height="112" rx="14" fill="none" stroke="#B79CFF" stroke-width="2"/>
+<rect x="50" y="506.75000000000006" width="34" height="3" fill="#B79CFF"/>
+<text x="50" y="534.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#B79CFF" letter-spacing="1.5">INTERFACE</text>
+<text x="50" y="568.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#F4F2FA" >React · Next.js</text>
+<text x="50" y="600.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C3B6E6" >Telas e interação com o usuário</text><path d="M66 619.75v24" fill="none" stroke="#3A1E67" stroke-width="2"/>
+<path class="flow" d="M66 619.75v24" fill="none" stroke="#8FA8F0" stroke-width="2" stroke-linecap="round"/>
+<path class="pkt" style="animation-delay:0.6s" d="M66 619.75v24" pathLength="100" fill="none" stroke="#F4F2FA" stroke-width="5" stroke-linecap="round"/><rect x="32" y="644.75" width="536" height="112" rx="14" fill="#1F0340" stroke="#3A1E67"/>
+<rect class="lit" style="animation-delay:1.5s" x="32" y="644.75" width="536" height="112" rx="14" fill="none" stroke="#8FA8F0" stroke-width="2"/>
+<rect x="50" y="644.75" width="34" height="3" fill="#8FA8F0"/>
+<text x="50" y="672.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#8FA8F0" letter-spacing="1.5">API</text>
+<text x="50" y="706.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#F4F2FA" >Node.js · NestJS</text>
+<text x="50" y="738.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C3B6E6" >Regras de negócio e integrações</text><path d="M66 757.75v24" fill="none" stroke="#3A1E67" stroke-width="2"/>
+<path class="flow" d="M66 757.75v24" fill="none" stroke="#F29AC0" stroke-width="2" stroke-linecap="round"/>
+<path class="pkt" style="animation-delay:2.1s" d="M66 757.75v24" pathLength="100" fill="none" stroke="#F4F2FA" stroke-width="5" stroke-linecap="round"/><rect x="32" y="782.75" width="536" height="112" rx="14" fill="#1F0340" stroke="#3A1E67"/>
+<rect class="lit" style="animation-delay:3s" x="32" y="782.75" width="536" height="112" rx="14" fill="none" stroke="#F29AC0" stroke-width="2"/>
+<rect x="50" y="782.75" width="34" height="3" fill="#F29AC0"/>
+<text x="50" y="810.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#F29AC0" letter-spacing="1.5">DADOS</text>
+<text x="50" y="844.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#F4F2FA" >PostgreSQL</text>
+<text x="50" y="876.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#C3B6E6" >Modelagem e persistência</text>
+<rect x="32" y="924.75" width="536" height="1" fill="#3A1E67"/><text x="32" y="958.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#8FA8F0" letter-spacing="1.5">CARGO ATUAL</text><text x="32" y="987.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#F4F2FA" >Gerente de Operações · Axtron.IO</text><text x="32" y="1022.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#8FA8F0" letter-spacing="1.5">LOCALIZAÇÃO</text><text x="32" y="1051.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#F4F2FA" >Santo André, SP · Brasil</text><text x="32" y="1086.75" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#8FA8F0" letter-spacing="1.5">FORMAÇÃO</text><text x="32" y="1115.75" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#F4F2FA" >Técnico em Des. de Sistemas · SENAI</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="574" viewBox="0 0 1000 574" role="img" aria-labelledby="t d">
+<title id="t">O que me diferencia</title>
+<desc id="d">APIs e regras de negócio: No Nexly, criei APIs para agenda, estoque e vendas. Back-end e Full Stack: No Zenith, uso Next.js na interface e NestJS no back-end. Dados multiempresa: No Nexly, atuei no isolamento de dados por empresa com RLS. Segurança de aplicações: O NexusAuth reúne login, permissões por papel e 2FA. Testes e qualidade: O NexusAuth usa Jest; o Purple Talent, unittest e Playwright. Integração de serviços: O Zenith se integra ao NexusAuth e ao Gemini. Liderança: Na Axtron.IO, distribuo atividades e alinho os prazos da equipe. Organização: Estruturei um fluxo que dobrou as entregas mensais e reduziu o retrabalho em cerca de 50%. Comunicação: Alinho prioridades e prazos e apoio a equipe durante as entregas.</desc>
+<rect x="0.75" y="0.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="22" y="0" width="34" height="3" fill="#B79CFF"/>
+<g transform="translate(22 24) scale(1.25)" fill="none" stroke="#B79CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" />
+</g>
+<text x="302" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">01</text>
+<text x="22" y="90" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >APIs e regras de negócio</text><text x="22" y="122" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >No Nexly, criei APIs para agenda,</text><text x="22" y="146" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >estoque e vendas.</text><rect x="338.75" y="0.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="360" y="0" width="34" height="3" fill="#8FA8F0"/>
+<g transform="translate(360 24) scale(1.25)" fill="none" stroke="#8FA8F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+</g>
+<text x="640" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">02</text>
+<text x="360" y="90" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Back-end e Full Stack</text><text x="360" y="122" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >No Zenith, uso Next.js na</text><text x="360" y="146" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >interface e NestJS no back-end.</text><rect x="676.75" y="0.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="698" y="0" width="34" height="3" fill="#F29AC0"/>
+<g transform="translate(698 24) scale(1.25)" fill="none" stroke="#F29AC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+  <path d="M3 12A9 3 0 0 0 21 12" />
+</g>
+<text x="978" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">03</text>
+<text x="698" y="90" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Dados multiempresa</text><text x="698" y="122" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >No Nexly, atuei no isolamento de</text><text x="698" y="146" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >dados por empresa com RLS.</text><rect x="0.75" y="188.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="22" y="188" width="34" height="3" fill="#B79CFF"/>
+<g transform="translate(22 212) scale(1.25)" fill="none" stroke="#B79CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</g>
+<text x="302" y="232" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">04</text>
+<text x="22" y="278" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Segurança de aplicações</text><text x="22" y="310" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >O NexusAuth reúne login,</text><text x="22" y="334" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >permissões por papel e 2FA.</text><rect x="338.75" y="188.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="360" y="188" width="34" height="3" fill="#8FA8F0"/>
+<g transform="translate(360 212) scale(1.25)" fill="none" stroke="#8FA8F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m9 12 2 2 4-4" />
+</g>
+<text x="640" y="232" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">05</text>
+<text x="360" y="278" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Testes e qualidade</text><text x="360" y="310" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >O NexusAuth usa Jest; o Purple</text><text x="360" y="334" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >Talent, unittest e Playwright.</text><rect x="676.75" y="188.75" width="322.5" height="172.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="698" y="188" width="34" height="3" fill="#F29AC0"/>
+<g transform="translate(698 212) scale(1.25)" fill="none" stroke="#F29AC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M12 22v-5" />
+  <path d="M9 8V2" />
+  <path d="M15 8V2" />
+  <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+</g>
+<text x="978" y="232" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">06</text>
+<text x="698" y="278" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Integração de serviços</text><text x="698" y="310" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >O Zenith se integra ao NexusAuth</text><text x="698" y="334" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >e ao Gemini.</text><rect x="0.75" y="376.75" width="322.5" height="196.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="22" y="376" width="34" height="3" fill="#B79CFF"/>
+<g transform="translate(22 400) scale(1.25)" fill="none" stroke="#B79CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+</g>
+<text x="302" y="420" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">07</text>
+<text x="22" y="466" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Liderança</text><text x="22" y="498" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >Na Axtron.IO, distribuo atividades</text><text x="22" y="522" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >e alinho os prazos da equipe.</text><rect x="338.75" y="376.75" width="322.5" height="196.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="360" y="376" width="34" height="3" fill="#8FA8F0"/>
+<g transform="translate(360 400) scale(1.25)" fill="none" stroke="#8FA8F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</g>
+<text x="640" y="420" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">08</text>
+<text x="360" y="466" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Organização</text><text x="360" y="498" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >Estruturei um fluxo que dobrou</text><text x="360" y="522" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >as entregas mensais e reduziu o</text><text x="360" y="546" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >retrabalho em cerca de 50%.</text><rect x="676.75" y="376.75" width="322.5" height="196.5" rx="16" fill="#13002A" stroke="#3A1E67" stroke-width="1.5"/>
+<rect x="698" y="376" width="34" height="3" fill="#F29AC0"/>
+<g transform="translate(698 400) scale(1.25)" fill="none" stroke="#F29AC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M18 21a8 8 0 0 0-16 0" />
+  <circle cx="10" cy="8" r="5" />
+  <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+</g>
+<text x="978" y="420" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#9D8FC4" text-anchor="end">09</text>
+<text x="698" y="466" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA" >Comunicação</text><text x="698" y="498" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >Alinho prioridades e prazos e</text><text x="698" y="522" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >apoio a equipe durante as</text><text x="698" y="546" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#C3B6E6" >entregas.</text>
+</svg>

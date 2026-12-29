@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="96" viewBox="0 0 200 96" role="img" aria-labelledby="t d">
+<title id="t">Currículo PDF</title>
+<desc id="d">Botão: Currículo PDF</desc>
+<rect x="1" y="1" width="198" height="94" rx="14" fill="#13002A" stroke="#4B2E83" stroke-width="1.5"/>
+<g transform="translate(87 17) scale(1.0833333333333333)" fill="none" stroke="#8FA8F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</g>
+<text x="100" y="76" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" fill="#F4F2FA" text-anchor="middle">Currículo PDF</text>
+</svg>

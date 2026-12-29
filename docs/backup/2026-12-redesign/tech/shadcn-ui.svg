@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="34" viewBox="0 0 121 34" role="img" aria-label="shadcn/ui">
+<title>shadcn/ui</title>
+<defs></defs>
+<rect x=".75" y=".75" width="119.5" height="32.5" rx="10" fill="#0D0B14" stroke="#39315A" stroke-width="1"/>
+<g transform="translate(14 9) scale(0.6666666666666666)"><path d="M22.219 11.784 11.784 22.219c-.407.407-.407 1.068 0 1.476.407.407 1.068.407 1.476 0L23.695 13.26c.407-.408.407-1.069 0-1.476-.408-.407-1.069-.407-1.476 0ZM20.132.305.305 20.132c-.407.407-.407 1.068 0 1.476.408.407 1.069.407 1.476 0L21.608 1.781c.407-.407.407-1.068 0-1.476-.408-.407-1.069-.407-1.476 0Z" fill="#8FA8F0"/></g>
+<text x="38" y="21.9" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#F4F2FA">shadcn/ui</text>
+</svg>

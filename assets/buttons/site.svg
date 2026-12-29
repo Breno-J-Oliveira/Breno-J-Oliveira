@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="44" viewBox="0 0 141 44" role="img" aria-labelledby="t d">
+<title id="t">Ver site</title>
+<desc id="d">Botão: Ver site</desc>
+<rect x="1" y="1" width="139" height="42" rx="11" fill="#13002A" stroke="#4B2E83" stroke-width="1.5"/>
+<g transform="translate(18 11) scale(0.9166666666666666)" fill="none" stroke="#8FA8F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M15 3h6v6" />
+  <path d="M10 14 21 3" />
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+</g>
+<text x="50" y="28" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#F4F2FA" >Ver site</text>
+</svg>

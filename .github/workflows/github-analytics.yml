@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/profile/github-activity.svg assets/profile/github-languages.svg
+          git add assets/profile/github-activity.svg assets/profile/github-languages.svg assets/profile/github-activity-narrow.svg assets/profile/github-languages-narrow.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: atualiza analytics do GitHub"
           for attempt in 1 2 3; do

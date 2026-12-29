@@ -10,23 +10,16 @@ export const links = {
   cv: "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira/raw/refs/heads/main/assets/curriculo/Breno-Oliveira-CV.pdf",
   visitors:
     "https://komarev.com/ghpvc/?username=Breno-J-Oliveira&color=5B3FA0&labelColor=2A0245&style=flat-square&label=VISITANTES",
-  typing:
-    "https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=2600&pause=1100&color=8FA8F0&center=true&vCenter=true&width=760&height=44&lines=" +
-    ["Software Development", "Backend & APIs", "TypeScript & NestJS", "Full Stack Development", "PostgreSQL & System Integration"]
-      .map(encodeURIComponent)
-      .join(";"),
 };
 
+// Faixa de fatos da abertura.
 export const info = [
-  { label: "CARGO ATUAL", value: "Gerente de Operações", sub: "Axtron.IO" },
-  { label: "LOCALIZAÇÃO", value: "Santo André, São Paulo, Brazil", sub: "" },
-  { label: "STATUS", value: "Aberto a oportunidades", sub: "", live: true },
-  {
-    label: "INTERESSE PROFISSIONAL",
-    value: "Desenvolvimento de Software, Back-end, Full Stack e Análise de Sistemas",
-    sub: "",
-  },
+  { label: "CARGO ATUAL", value: "Gerente de Operações · Axtron.IO" },
+  { label: "LOCALIZAÇÃO", value: "Santo André, SP · Brasil" },
+  { label: "FORMAÇÃO", value: "Técnico em Des. de Sistemas · SENAI" },
 ];
+
+export const about = "Concluí o Técnico em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer. Lá, aprendi a planejar e construir sistemas em equipe.\n\nTambém sou Gerente de Operações na **Axtron.IO**, onde coordeno uma equipe remota de cinco pessoas. Organizar prioridades e acompanhar entregas me ensinou a olhar para o processo inteiro, não só para a minha etapa.\n\nNo desenvolvimento, é essa visão que me interessa: entender como as partes de um sistema se conectam, da regra de negócio ao dado salvo. Aprendo construindo projetos e complemento a prática com cursos.";
 
 export const focusTech = [
   { label: "TypeScript", brand: "siTypescript" },
@@ -38,16 +31,15 @@ export const focusTech = [
 ];
 
 export const differentials = [
-  { icon: "server", title: "Desenvolvimento Back-end", text: "APIs REST, regras de negócio, integrações e arquitetura modular." },
-  { icon: "layers", title: "Desenvolvimento Full Stack", text: "Interfaces com React e Next.js integradas a serviços de back-end." },
-  { icon: "shield-check", title: "Segurança de aplicações", text: "Autenticação, autorização, JWT, JWKS, OAuth, RBAC e RLS." },
-  { icon: "database", title: "Bancos de dados", text: "PostgreSQL, MySQL, SQLite, Redis, Prisma e modelagem relacional." },
-  { icon: "badge-check", title: "Qualidade de software", text: "Jest, Vitest, Playwright, unittest e documentação técnica." },
-  {
-    icon: "users",
-    title: "Organização e colaboração",
-    text: "Coordenação de equipe na Axtron.IO e experiência em projetos acadêmicos desenvolvidos em grupo.",
-  },
+  { title: "APIs e regras de negócio", text: "No Nexly, criei APIs para agenda, estoque e vendas." },
+  { title: "Back-end e Full Stack", text: "No Zenith, uso Next.js na interface e NestJS no back-end." },
+  { title: "Dados multiempresa", text: "No Nexly, atuei no isolamento de dados por empresa com RLS." },
+  { title: "Segurança de aplicações", text: "O NexusAuth reúne login, permissões por papel e 2FA." },
+  { title: "Testes e qualidade", text: "O NexusAuth usa Jest; o Purple Talent, unittest e Playwright." },
+  { title: "Integração de serviços", text: "O Zenith se integra ao NexusAuth e ao Gemini." },
+  { title: "Liderança", text: "Na Axtron.IO, distribuo atividades e alinho os prazos da equipe." },
+  { title: "Organização", text: "Estruturei um fluxo que dobrou as entregas mensais e reduziu o retrabalho em cerca de 50%." },
+  { title: "Comunicação", text: "Alinho prioridades e prazos e apoio a equipe durante as entregas." },
 ];
 
 const T = (label, brand) => ({ label, brand });
@@ -55,6 +47,7 @@ const T = (label, brand) => ({ label, brand });
 export const categories = [
   {
     id: "linguagens",
+    short: "Linguagens",
     title: "Linguagens de programação",
     icon: "code-xml",
     accent: C.vanitySoft,
@@ -68,6 +61,7 @@ export const categories = [
   },
   {
     id: "backend",
+    short: "Back-end e APIs",
     title: "Back-end e APIs",
     icon: "server",
     accent: C.blueSoft,
@@ -79,6 +73,7 @@ export const categories = [
   },
   {
     id: "frontend",
+    short: "Front-end",
     title: "Front-end e interfaces",
     icon: "layout-dashboard",
     accent: C.lilac,
@@ -92,6 +87,7 @@ export const categories = [
   },
   {
     id: "dados",
+    short: "Dados e ORM",
     title: "Banco de dados e ORM",
     icon: "database",
     accent: C.vanitySoft,
@@ -103,6 +99,7 @@ export const categories = [
   },
   {
     id: "seguranca",
+    short: "Segurança",
     title: "Segurança e autenticação",
     icon: "shield-check",
     accent: C.pinkSoft,
@@ -114,6 +111,7 @@ export const categories = [
   },
   {
     id: "testes",
+    short: "Testes",
     title: "Testes e qualidade",
     icon: "badge-check",
     accent: C.lilac,
@@ -125,6 +123,7 @@ export const categories = [
   },
   {
     id: "devops",
+    short: "DevOps",
     title: "DevOps e infraestrutura",
     icon: "boxes",
     accent: C.blueSoft,
@@ -139,6 +138,7 @@ export const categories = [
   },
   {
     id: "bibliotecas",
+    short: "Bibliotecas",
     title: "Bibliotecas e integrações",
     icon: "plug",
     accent: C.vanitySoft,
@@ -150,6 +150,7 @@ export const categories = [
   },
   {
     id: "multiplataforma",
+    short: "Multiplataforma",
     title: "Desenvolvimento multiplataforma",
     icon: "smartphone",
     accent: C.lilac,
@@ -158,6 +159,7 @@ export const categories = [
   },
   {
     id: "arquitetura",
+    short: "Arquitetura",
     title: "Arquitetura e engenharia",
     icon: "blocks",
     accent: C.blueSoft,
@@ -169,6 +171,7 @@ export const categories = [
   },
   {
     id: "hardware",
+    short: "Hardware",
     title: "Hardware e virtualização",
     icon: "microchip",
     accent: C.vanitySoft,
@@ -177,6 +180,7 @@ export const categories = [
   },
   {
     id: "ia",
+    short: "Inteligência artificial",
     title: "Inteligência artificial",
     icon: "brain",
     accent: C.pinkSoft,
@@ -202,32 +206,34 @@ export const projects = [
     n: "01",
     id: "nexly",
     name: "Nexly",
+    layers: ["Next.js", "NestJS", "PostgreSQL"],
     accent: "#7DB8D8",
     image: "assets/projects/nexly.jpg",
-    desc: "Sistema de gestão para pequenos negócios e barbearias, com agenda, estoque e vendas integrados em uma arquitetura multiempresa.",
+    desc: "Pequenos negócios precisam que agenda, estoque e vendas trabalhem juntos. O Nexly reúne os três em um sistema multiempresa.",
     kind: "TCC aprovado · Em equipe",
     status: "Concluído",
     statusText: "Concluído · TCC aprovado",
     tech: ["TypeScript", "NestJS", "Next.js", "PostgreSQL", "Prisma", "Redis", "Docker"],
-    contribution:
-      "Atuação principalmente no back-end: APIs e regras de negócio que integram agenda, estoque e vendas (com baixa de insumos ao concluir o atendimento), além de autenticação e isolamento de dados entre empresas.",
-    highlight: "Isolamento multiempresa com políticas por linha (RLS) no PostgreSQL.",
+    contribution: "Atuei principalmente no back-end, com APIs e regras de negócio. Ao concluir um atendimento, o sistema dá baixa nos insumos.",
+    highlight: "Políticas de RLS no PostgreSQL isolam os dados de cada empresa.",
     study: "https://breno-oliveira.vercel.app/projetos/nexly/",
     code: "https://github.com/Breno-J-Oliveira/Nexly",
+    live: { url: "https://nexly-web.vercel.app/", key: "demo", label: "Demonstração" },
   },
   {
     n: "02",
     id: "purple-talent",
     name: "Purple Talent",
+    layers: ["JavaScript", "Flask", "SQLite"],
     accent: "#B79CFF",
     image: "assets/projects/purple-talent.jpg",
-    desc: "Plataforma acadêmica de recrutamento em cibersegurança, com vagas, candidaturas, desafios práticos e avaliação por mentores.",
+    desc: "Plataforma acadêmica de recrutamento em cibersegurança, com vagas, candidaturas e avaliação por mentores.",
     kind: "Projeto acadêmico · Equipe de 5",
     status: "Publicado",
     statusText: "Em andamento · plataforma publicada",
     tech: ["Python", "Flask", "SQLite", "JavaScript", "QEMU", "Playwright"],
-    contribution: "Desenvolvimento da plataforma em uma equipe de cinco pessoas.",
-    highlight: "Desafios práticos em laboratórios de máquinas virtuais descartáveis (QEMU/Ubuntu), com avaliação por mentores.",
+    contribution: "Participei do desenvolvimento em uma equipe de cinco pessoas.",
+    highlight: "Os desafios práticos rodam em máquinas virtuais Ubuntu descartáveis, criadas com QEMU.",
     study: "https://breno-oliveira.vercel.app/projetos/purple-talent/",
     code: "https://github.com/Breno-J-Oliveira/CTI-PurpleTalent",
   },
@@ -235,15 +241,16 @@ export const projects = [
     n: "03",
     id: "zenith",
     name: "Zenith",
+    layers: ["Next.js", "NestJS", "Prisma"],
     accent: "#FF4D6D",
     image: "assets/projects/zenith.svg",
-    desc: "Workspace pessoal de produtividade para tarefas, metas, rotinas e calendário.",
+    desc: "Workspace pessoal para organizar tarefas, metas, rotinas e calendário em um só lugar.",
     kind: "Projeto pessoal",
     status: "Em desenvolvimento",
     statusText: "Em desenvolvimento",
     tech: ["Next.js", "NestJS", "TypeScript", "Prisma", "Turborepo"],
-    contribution: "Projeto pessoal organizado como monorepo (Turborepo), com front-end em Next.js e back-end em NestJS.",
-    highlight: "Autenticação integrada ao NexusAuth e recursos de IA com Gemini (resumo diário e chat).",
+    contribution: "Projeto individual em monorepo, com interface em Next.js e back-end em NestJS.",
+    highlight: "Integração com o NexusAuth para autenticação e com o Gemini para o resumo diário e o chat.",
     study: "https://breno-oliveira.vercel.app/projetos/zenith/",
     code: "https://github.com/Breno-J-Oliveira/Zenith",
   },
@@ -251,15 +258,16 @@ export const projects = [
     n: "04",
     id: "nexusauth",
     name: "NexusAuth",
+    layers: [null, "NestJS", "PostgreSQL"],
     accent: "#8FA8F0",
     image: "assets/projects/nexusauth.jpg",
-    desc: "Serviço pessoal de autenticação e autorização, com login, sessões e permissões por papel.",
+    desc: "API que centraliza autenticação, sessões e permissões de acesso.",
     kind: "Projeto pessoal · Individual",
     status: "Em andamento",
     statusText: "Em andamento",
     tech: ["NestJS", "TypeScript", "PostgreSQL", "Prisma", "Redis", "Docker", "Jest"],
-    contribution: "Projeto pessoal e individual.",
-    highlight: "JWT RS256 validado via JWKS, OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.",
+    contribution: "Projeto individual: desenvolvo a API e as regras de login, sessão e permissão.",
+    highlight: "JWT RS256 com JWKS, OAuth com Google e GitHub, RBAC, 2FA e limitação de requisições.",
     study: "https://breno-oliveira.vercel.app/projetos/nexusauth/",
     code: "https://github.com/Breno-J-Oliveira/NexusAuth",
   },

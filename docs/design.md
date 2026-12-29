@@ -1,19 +1,20 @@
 # Design do perfil
 
-Estilo minimalista inspirado no portfólio (breno-oliveira.vercel.app): superfícies planas,
-linhas finas, rótulos em mono, títulos numerados e um único acento rosa.
+Roxos profundos com azul e rosa (tons de referência do projeto). Assinatura: um pulso que percorre interface, API e dados.
 
 | Uso | Cor |
 | --- | --- |
-| Fundo | `#13002A` (Space Grey) |
-| Linhas e bordas | `#3A1E67` (Christalle) |
-| Botão principal | `#D3197E` (Vivid Cerise) |
-| Acento pontual | `#E65A98` (Tutuji Pink) |
-| Detalhes azuis | `#38518E` (Chinese Blue), `#5491B3` (Vanity) |
+| Fundo | `#13002A` |
+| Superfícies | `#2A0245` |
+| Bordas | `#3A1E67` |
+| Preenchimentos | `#38518E` |
+| Detalhes | `#5491B3` |
+| Estados e chamadas | `#E65A98`, `#D3197E` |
 
 ## Como editar
 
-- Conteúdo (textos, stack, projetos): `scripts/lib/content.mjs`
-- Rodar `npm install && npm run build:assets` regenera README e SVGs estáticos.
-- `npm run build:analytics` e `npm run build:wakatime` atualizam os cartões dinâmicos (também rodam via Actions).
-- Originais anteriores: `docs/backup/2026-original/`.
+- O `README.md` é gerado. Edite os textos em `scripts/lib/content.mjs` (o resumo da abertura fica em `scripts/lib/svg-parts.mjs`).
+- Rode `npm install && npm run build:assets`.
+- Os cartões de GitHub e WakaTime são atualizados pelas Actions, em versão larga e estreita.
+- A abertura tem versões clara/escura, larga/estreita e animada/estática.
+- Design anterior: `docs/backup/2026-12-redesign/` (e `2026-original/`).

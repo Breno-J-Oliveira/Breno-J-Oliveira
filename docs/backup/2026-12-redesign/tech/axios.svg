@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="34" viewBox="0 0 90 34" role="img" aria-label="Axios">
+<title>Axios</title>
+<defs></defs>
+<rect x=".75" y=".75" width="88.5" height="32.5" rx="10" fill="#0D0B14" stroke="#39315A" stroke-width="1"/>
+<g transform="translate(14 9) scale(0.6666666666666666)"><path d="M11.0683 2.89968V22.2973l-2.11399 1.70265V7.8638H4.975l6.0933-4.96412zM14.93426 0v15.76724H19.025l-6.20044 5.08865V1.4689L14.93426 0z" fill="#8FA8F0"/></g>
+<text x="38" y="21.9" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#F4F2FA">Axios</text>
+</svg>

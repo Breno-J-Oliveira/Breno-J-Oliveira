@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="60" viewBox="0 0 340 60" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-labelledby="t d">
 <title id="t">Explorar portfólio</title>
 <desc id="d">Abre o portfólio em breno-oliveira.vercel.app</desc>
-<rect x="1" y="1" width="338" height="58" rx="12" fill="#D3197E"/>
-<text x="26" y="38" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">Explorar portfólio</text>
-<g transform="translate(286 17) scale(1.0833333333333333)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="b"><stop stop-color="#38518E"/><stop offset="1" stop-color="#D3197E"/></linearGradient></defs>
+<rect width="1000" height="72" rx="14" fill="url(#b)"/>
+<text x="28" y="44.4" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#fff" >Explorar portfólio</text>
+<text x="924" y="42" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#fff" text-anchor="end">breno-oliveira.vercel.app</text>
+<g transform="translate(944 21) scale(1.25)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
 
   <path d="M7 7h10v10" />
   <path d="M7 17 17 7" />

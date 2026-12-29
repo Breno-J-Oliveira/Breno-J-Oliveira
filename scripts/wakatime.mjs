@@ -19,7 +19,7 @@ function frame(W, H, title, body) {
     <linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient>
     <radialGradient id="gl"><stop stop-color="${C.blue}" stop-opacity=".5"/><stop offset="1" stop-color="${C.blue}" stop-opacity="0"/></radialGradient>
     <radialGradient id="gp"><stop stop-color="${C.cerise}" stop-opacity=".32"/><stop offset="1" stop-color="${C.cerise}" stop-opacity="0"/></radialGradient>
-    <clipPath id="cl"><rect width="${W}" height="${H}" rx="24"/></clipPath>
+    <clipPath id="cl"><rect width="${W}" height="${H}" rx="20"/></clipPath>
     <style>
       .dr{animation:dr 18s ease-in-out infinite alternate}
       .dp{animation:dp 22s ease-in-out infinite alternate}
@@ -33,14 +33,14 @@ function frame(W, H, title, body) {
   <g clip-path="url(#cl)">
     <rect width="${W}" height="${H}" fill="${C.space}"/>
       </g>
-  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="23.25" fill="none" stroke="${C.christalle}" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="${W - 1.5}" height="${H - 1.5}" rx="20" fill="none" stroke="${C.christalle}" stroke-width="1.5"/>
   <g font-family="${SANS}">
   ${body}
   </g></svg>
 `;
 }
 
-export function renderStats(data, date = new Date()) {
+export function renderStats(data, date = new Date(), narrow = false) {
   const total = data?.total_seconds_including_other_language ?? data?.total_seconds;
   const average = data?.daily_average_including_other_language ?? data?.daily_average;
   if (!data || !Number.isFinite(total) || total < 0 ||
@@ -95,10 +95,27 @@ export function renderStats(data, date = new Date()) {
   ${rows || `<text x="480" y="140" fill="${C.muted}" font-size="17">Sem registros no período</text>`}
   <text x="40" y="372" fill="${C.muted}" font-size="14">Sincronizado em ${stamp} · UTC</text>
   ${note ? `<text x="1160" y="372" text-anchor="end" fill="${C.muted}" font-size="14">${esc(note)}</text>` : ""}`;
+  if (narrow) {
+    const list = languages.map((l, i) => {
+      const y = 222 + i * 58;
+      return `<circle cx="32" cy="${y - 7}" r="7" fill="${LANG_COLORS[i]}"/>
+  <text x="50" y="${y}" fill="${C.text}" font-size="21" font-weight="600">${esc([...l.name].slice(0, 22).join(""))}</text>
+  <text x="576" y="${y}" text-anchor="end" fill="${C.muted}" font-size="20">${duration(l.total_seconds)} · ${pct(l.total_seconds)}</text>
+  <rect x="24" y="${y + 14}" width="${Math.max(4, Math.round(552 * l.total_seconds / languages[0].total_seconds))}" height="7" rx="3.5" fill="${LANG_COLORS[i]}"/>`;
+    }).join("");
+    const h = 222 + Math.max(languages.length, 1) * 58 + 36;
+    return frame(600, h, "Atividade de programação no WakaTime nos últimos 7 dias", `<text x="24" y="44" fill="${C.vanitySoft}" font-size="19" letter-spacing="2" font-family="${MONO}">WAKATIME · 7 DIAS</text>
+  <text x="24" y="92" fill="${C.muted}" font-size="19">Tempo registrado</text><text x="312" y="92" fill="${C.muted}" font-size="19">Média diária</text>
+  <text x="24" y="146" fill="${C.text}" font-size="46" font-weight="800">${duration(total)}</text><text x="312" y="146" fill="${C.text}" font-size="46" font-weight="800">${duration(average)}</text>
+  <rect x="24" y="174" width="552" height="1" fill="${C.line}"/>
+  ${list}
+  <text x="24" y="${h - 24}" fill="${C.muted}" font-size="17">Sincronizado em ${stamp} · UTC</text>`);
+  }
   return frame(1200, 400, "Atividade de programação no WakaTime nos últimos 7 dias", body);
 }
 
-export function renderPending() {
+export function renderPending(narrow = false) {
+  if (narrow) return frame(600, 160, "WakaTime: sincronização pendente", `<text x="24" y="56" fill="${C.vanitySoft}" font-size="19" font-family="${MONO}">WAKATIME · 7 DIAS</text><text x="24" y="108" fill="${C.text}" font-size="30" font-weight="700">Sincronização pendente</text>`);
   const body = `<text x="48" y="64" fill="${C.vanitySoft}" font-size="16" letter-spacing="2" font-family="${MONO}">WAKATIME · 7 DIAS</text>
   <text x="48" y="116" fill="${C.text}" font-size="32" font-weight="700">Sincronização pendente</text>
   <text x="48" y="154" fill="${C.muted}" font-size="18">Os dados aparecem após a primeira execução do workflow.</text>`;
@@ -122,11 +139,12 @@ export async function fetchStats(token, fetcher = fetch, pause = (ms) => new Pro
 }
 
 async function main() {
-  const svg = process.argv.includes("--placeholder")
-    ? renderPending()
-    : renderStats(await fetchStats(process.env.WAKATIME_OAUTH_TOKEN));
+  const pending = process.argv.includes("--placeholder");
+  const data = pending ? null : await fetchStats(process.env.WAKATIME_OAUTH_TOKEN);
+  const render = (narrow) => (pending ? renderPending(narrow) : renderStats(data, new Date(), narrow));
+  const files = [[output, render(false)], [output.replace(".svg", "-narrow.svg"), render(true)]];
   await mkdir(dirname(output), { recursive: true });
-  await writeFile(output, svg, "utf8");
+  for (const [file, svg] of files) await writeFile(file, svg, "utf8");
   console.log("Imagem do WakaTime preparada.");
 }
 

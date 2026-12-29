@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="96" viewBox="0 0 600 96" role="img" aria-labelledby="t d">
+<title id="t">Explorar portfólio</title>
+<desc id="d">Abre o portfólio em breno-oliveira.vercel.app</desc>
+<defs><linearGradient id="b"><stop stop-color="#38518E"/><stop offset="1" stop-color="#D3197E"/></linearGradient></defs>
+<rect width="600" height="96" rx="14" fill="url(#b)"/>
+<text x="28" y="58.5" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" >Explorar portfólio</text>
+
+<g transform="translate(544 33) scale(1.25)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</g>
+</svg>
