@@ -23,11 +23,11 @@
   <g font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
   <text x="24" y="44" fill="#7DB8D8" font-size="19" letter-spacing="2" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace">WAKATIME · 7 DIAS</text>
   <text x="24" y="92" fill="#C3B6E6" font-size="19">Tempo registrado</text><text x="312" y="92" fill="#C3B6E6" font-size="19">Média diária</text>
-  <text x="24" y="146" fill="#F4F2FA" font-size="46" font-weight="800">3h 34m</text><text x="312" y="146" fill="#F4F2FA" font-size="46" font-weight="800">1h 11m</text>
+  <text x="24" y="146" fill="#F4F2FA" font-size="46" font-weight="800">3h 14m</text><text x="312" y="146" fill="#F4F2FA" font-size="46" font-weight="800">1h 37m</text>
   <rect x="24" y="174" width="552" height="1" fill="#4B2E83"/>
   <circle cx="32" cy="215" r="7" fill="#8FA8F0"/>
   <text x="50" y="222" fill="#F4F2FA" font-size="21" font-weight="600">Other</text>
-  <text x="576" y="222" text-anchor="end" fill="#C3B6E6" font-size="20">3h 34m · 100,0%</text>
+  <text x="576" y="222" text-anchor="end" fill="#C3B6E6" font-size="20">3h 14m · 100,0%</text>
   <rect x="24" y="236" width="552" height="7" rx="3.5" fill="#8FA8F0"/>
-  <text x="24" y="292" fill="#C3B6E6" font-size="17">Sincronizado em 2026-12-29 · UTC</text>
+  <text x="24" y="292" fill="#C3B6E6" font-size="17">Sincronizado em 2026-12-30 · UTC</text>
   </g></svg>
