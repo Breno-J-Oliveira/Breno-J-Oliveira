@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="t d">
 <title id="t">GitHub: linguagens</title>
-<desc id="d">TypeScript 51.7%, HTML 15.5%, JavaScript 12.0%, Python 11.3%, CSS 6.4%, PHP 1.6%, Outras 1.5%. Repositórios próprios, sem forks (78). Proporção calculada pelo volume de código detectado pelo GitHub.</desc>
+<desc id="d">TypeScript 52.5%, HTML 15.1%, JavaScript 12.0%, Python 11.0%, CSS 6.3%, PHP 1.5%, Outras 1.4%. Repositórios próprios, sem forks (78). Proporção calculada pelo volume de código detectado pelo GitHub.</desc>
 <defs>
   <linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset="1" stop-color="#B79CFF"/></linearGradient>
   <radialGradient id="gl"><stop stop-color="#38518E" stop-opacity=".5"/><stop offset="1" stop-color="#38518E" stop-opacity="0"/></radialGradient>
@@ -22,20 +22,20 @@
   </g>
 <rect x=".75" y=".75" width="1198.5" height="290.5" rx="20" fill="none" stroke="#3A1E67" stroke-width="1.5"/>
 <text x="40" y="46" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#B79CFF">LINGUAGENS · VOLUME DE CÓDIGO NOS REPOSITÓRIOS PÚBLICOS</text>
-<clipPath id="bar"><rect x="40" y="76" width="1120" height="16" rx="8"/></clipPath><g clip-path="url(#bar)"><rect x="40.0" y="76" width="577.1" height="16" fill="#8FA8F0"><title>TypeScript</title></rect><rect x="619.1" y="76" width="171.6" height="16" fill="#B79CFF"><title>HTML</title></rect><rect x="792.7" y="76" width="132.8" height="16" fill="#F29AC0"><title>JavaScript</title></rect><rect x="927.5" y="76" width="124.4" height="16" fill="#7DB8D8"><title>Python</title></rect><rect x="1053.9" y="76" width="69.9" height="16" fill="#8B6CF0"><title>CSS</title></rect><rect x="1125.8" y="76" width="15.5" height="16" fill="#E0489C"><title>PHP</title></rect><rect x="1143.4" y="76" width="14.6" height="16" fill="#9D8FC4"><title>Outras</title></rect></g><circle cx="48" cy="134" r="6" fill="#8FA8F0"/>
+<clipPath id="bar"><rect x="40" y="76" width="1120" height="16" rx="8"/></clipPath><g clip-path="url(#bar)"><rect x="40.0" y="76" width="586.4" height="16" fill="#8FA8F0"><title>TypeScript</title></rect><rect x="628.4" y="76" width="167.7" height="16" fill="#B79CFF"><title>HTML</title></rect><rect x="798.1" y="76" width="132.8" height="16" fill="#F29AC0"><title>JavaScript</title></rect><rect x="932.9" y="76" width="121.3" height="16" fill="#7DB8D8"><title>Python</title></rect><rect x="1056.2" y="76" width="68.5" height="16" fill="#8B6CF0"><title>CSS</title></rect><rect x="1126.7" y="76" width="15.1" height="16" fill="#E0489C"><title>PHP</title></rect><rect x="1143.8" y="76" width="14.2" height="16" fill="#9D8FC4"><title>Outras</title></rect></g><circle cx="48" cy="134" r="6" fill="#8FA8F0"/>
 <text x="64" y="140" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">TypeScript</text>
-<text x="64" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">51,7%</text><circle cx="328" cy="134" r="6" fill="#B79CFF"/>
+<text x="64" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">52,5%</text><circle cx="328" cy="134" r="6" fill="#B79CFF"/>
 <text x="344" y="140" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">HTML</text>
-<text x="344" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">15,5%</text><circle cx="608" cy="134" r="6" fill="#F29AC0"/>
+<text x="344" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">15,1%</text><circle cx="608" cy="134" r="6" fill="#F29AC0"/>
 <text x="624" y="140" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">JavaScript</text>
 <text x="624" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">12,0%</text><circle cx="888" cy="134" r="6" fill="#7DB8D8"/>
 <text x="904" y="140" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">Python</text>
-<text x="904" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">11,3%</text><circle cx="48" cy="188" r="6" fill="#8B6CF0"/>
+<text x="904" y="162" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">11,0%</text><circle cx="48" cy="188" r="6" fill="#8B6CF0"/>
 <text x="64" y="194" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">CSS</text>
-<text x="64" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">6,4%</text><circle cx="328" cy="188" r="6" fill="#E0489C"/>
+<text x="64" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">6,3%</text><circle cx="328" cy="188" r="6" fill="#E0489C"/>
 <text x="344" y="194" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">PHP</text>
-<text x="344" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">1,6%</text><circle cx="608" cy="188" r="6" fill="#9D8FC4"/>
+<text x="344" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">1,5%</text><circle cx="608" cy="188" r="6" fill="#9D8FC4"/>
 <text x="624" y="194" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#F4F2FA">Outras</text>
-<text x="624" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">1,5%</text>
-<text x="40" y="270" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C3B6E6">Repositórios próprios, sem forks (78). Proporção calculada pelo volume de código detectado pelo GitHub. Atualizado em 2027-01-01 (UTC).</text>
+<text x="624" y="216" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#C3B6E6">1,4%</text>
+<text x="40" y="270" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C3B6E6">Repositórios próprios, sem forks (78). Proporção calculada pelo volume de código detectado pelo GitHub. Atualizado em 2027-01-02 (UTC).</text>
 </svg>
